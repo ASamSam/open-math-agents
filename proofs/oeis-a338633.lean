@@ -10,15 +10,15 @@ namespace OMA.P_oeis_a338633
 
 open PowerSeries
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a324615.lean (proof of this lemma)
 private theorem coeff_sq_zmod2 (f : PowerSeries (ZMod 2)) (n : ℕ) :
     coeff n (f ^ 2) = if Even n then coeff (n / 2) f else 0 := by
-  have hsq : ∀ x : ZMod 2, x ^ 2 = x := by decide
-  have : Fact (Nat.Prime 2) := ⟨Nat.prime_two⟩
-  have hfrob : frobenius (ZMod 2) 2 = RingHom.id _ := RingHom.ext hsq
-  have hs : f ^ 2 = f.expand 2 (by decide) := by
-    simpa only [hfrob, MvPowerSeries.map_id, RingHom.id_apply, PowerSeries.expand] using
-      (MvPowerSeries.map_frobenius_expand 2 (by decide) (f := f)).symm
-  simp only [hs, PowerSeries.coeff_expand, even_iff_two_dvd]
+  have h : expand 2 (by decide) f = f ^ 2 := by
+    simpa only [ZMod.frobenius_zmod, MvPowerSeries.map_id, RingHom.id_apply,
+      expand] using
+      (MvPowerSeries.map_frobenius_expand (σ := Unit) (R := ZMod 2) 2 (by decide) (f := f))
+  rw [← h, coeff_expand]
+  simp only [even_iff_two_dvd]
 
 private theorem pow_two_iff {n : ℕ} (hn : n ≠ 1) :
     (∃ k : ℕ, n = 2 ^ k) ↔ Even n ∧ ∃ k : ℕ, n / 2 = 2 ^ k := by

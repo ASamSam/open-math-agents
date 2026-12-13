@@ -2,11 +2,11 @@ import OMAReductions.R_oeis_a110076_R1
 
 open OMA.S_oeis_a110076
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a337479.lean (proof of this lemma)
 lemma OMA.a110076_sigma_prime (r : ℕ) (hr : r.Prime) :
     ArithmeticFunction.sigma 1 r = r + 1 := by
-  have h := ArithmeticFunction.sigma_one_apply_prime_pow (i := 1) hr
-  rw [pow_one] at h
-  rw [h, Finset.sum_range_succ, Finset.sum_range_one, pow_zero, pow_one, add_comm]
+  rw [ArithmeticFunction.sigma_one_apply, hr.divisors, Finset.sum_pair hr.one_lt.ne]
+  omega
 
 lemma OMA.a110076_sigma_pq (p q : ℕ) (hp : p.Prime) (hq : q.Prime) (hpq : p ≠ q) :
     ArithmeticFunction.sigma 1 (p * q) = (p + 1) * (q + 1) := by

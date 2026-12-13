@@ -83,53 +83,86 @@ end OMA.Eleven47Pratt
 namespace OMA.Eleven47Certs
 open OMA.Eleven47Pratt
 
-theorem c2 : Nat.Prime 2 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
+theorem c2 : Nat.Prime 2 := by
+  decide
 
-theorem c3 : Nat.Prime 3 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/arxiv-2609.01367.lean (proof of this lemma)
+theorem c3 : Nat.Prime 3 := by decide
 
-theorem c5 : Nat.Prime 5 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos64.erdos_64.R1.H1.R1.H1.R1.H2.R3.H1.R2.H1.R1.H1.lean (proof of this lemma)
+theorem c5 : Nat.Prime 5 := by decide
 
-theorem c7 : Nat.Prime 7 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a068206.lean (proof of this lemma)
+theorem c7 : Nat.Prime 7 := by decide
 
-theorem c11 : Nat.Prime 11 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
+theorem c11 : Nat.Prime 11 := by
+  decide
 
-theorem c13 : Nat.Prime 13 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
+theorem c13 : Nat.Prime 13 := by
+  decide
 
-theorem c17 : Nat.Prime 17 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a375089.lean (proof of this lemma)
+theorem c17 : Nat.Prime 17 := by
+  decide
 
 theorem c19 : Nat.Prime 19 := by norm_num
 
-theorem c23 : Nat.Prime 23 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a375089.lean (proof of this lemma)
+theorem c23 : Nat.Prime 23 := by
+  decide
 
-theorem c29 : Nat.Prime 29 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
+theorem c29 : Nat.Prime 29 := by
+  decide
 
-theorem c31 : Nat.Prime 31 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a289740.lean (proof of this lemma)
+theorem c31 : Nat.Prime 31 := by decide
 
-theorem c37 : Nat.Prime 37 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/mo-264072.lean (proof of this lemma)
+theorem c37 : Nat.Prime 37 := by decide
 
-theorem c41 : Nat.Prime 41 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a375089.lean (proof of this lemma)
+theorem c41 : Nat.Prime 41 := by
+  decide
 
-theorem c43 : Nat.Prime 43 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a375089.lean (proof of this lemma)
+theorem c43 : Nat.Prime 43 := by
+  decide
 
 theorem c47 : Nat.Prime 47 := by norm_num
 
-theorem c53 : Nat.Prime 53 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a375089.lean (proof of this lemma)
+theorem c53 : Nat.Prime 53 := by
+  decide
 
-theorem c61 : Nat.Prime 61 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a375089.lean (proof of this lemma)
+theorem c61 : Nat.Prime 61 := by
+  decide
 
 theorem c67 : Nat.Prime 67 := by norm_num
 
-theorem c97 : Nat.Prime 97 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a375089.lean (proof of this lemma)
+theorem c97 : Nat.Prime 97 := by
+  decide
 
 theorem c103 : Nat.Prime 103 := by norm_num
 
-theorem c113 : Nat.Prime 113 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a375089.lean (proof of this lemma)
+theorem c113 : Nat.Prime 113 := by
+  decide
 
-theorem c127 : Nat.Prime 127 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a375089.lean (proof of this lemma)
+theorem c127 : Nat.Prime 127 := by
+  decide
 
 theorem c197 : Nat.Prime 197 := by norm_num
 
-theorem c281 : Nat.Prime 281 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a375089.lean (proof of this lemma)
+theorem c281 : Nat.Prime 281 := by
+  decide
 
 theorem c421 : Nat.Prime 421 := by norm_num
 
@@ -167,77 +200,26 @@ theorem c21397 : Nat.Prime 21397 := by norm_num
 
 theorem c28607 : Nat.Prime 28607 := by norm_num
 
-theorem c77069 : Nat.Prime 77069 := by
-  apply certify 77069 2 17 [2,2,19267] (by decide) (by decide +kernel) (by decide +kernel)
-  · intro q mem
-    have h : ∀q∈([2,2,19267]:List ℕ), q=2 ∨ q=19267 := by decide +kernel
-    rcases h q mem with rfl|rfl
-    · exact c2
-    · exact c19267
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem c77069 : Nat.Prime 77069 := by norm_num
 
-theorem c85819 : Nat.Prime 85819 := by
-  apply certify 85819 2 17 [2,3,14303] (by decide) (by decide +kernel) (by decide +kernel)
-  · intro q mem
-    have h : ∀q∈([2,3,14303]:List ℕ), q=2 ∨ q=3 ∨ q=14303 := by decide +kernel
-    rcases h q mem with rfl|rfl|rfl
-    · exact c2
-    · exact c3
-    · exact c14303
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem c85819 : Nat.Prime 85819 := by norm_num
 
-theorem c214457 : Nat.Prime 214457 := by
-  apply certify 214457 6 18 [2,2,2,11,2437] (by decide) (by decide +kernel) (by decide +kernel)
-  · intro q mem
-    have h : ∀q∈([2,2,2,11,2437]:List ℕ), q=2 ∨ q=11 ∨ q=2437 := by decide +kernel
-    rcases h q mem with rfl|rfl|rfl
-    · exact c2
-    · exact c11
-    · exact c2437
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem c214457 : Nat.Prime 214457 := by norm_num
 
-theorem c647617 : Nat.Prime 647617 := by
-  apply certify 647617 15 20 [2,2,2,2,2,2,3,3373] (by decide) (by decide +kernel) (by decide +kernel)
-  · intro q mem
-    have h : ∀q∈([2,2,2,2,2,2,3,3373]:List ℕ), q=2 ∨ q=3 ∨ q=3373 := by decide +kernel
-    rcases h q mem with rfl|rfl|rfl
-    · exact c2
-    · exact c3
-    · exact c3373
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem c647617 : Nat.Prime 647617 := by norm_num
 
-theorem c2054113 : Nat.Prime 2054113 := by
-  apply certify 2054113 5 21 [2,2,2,2,2,3,21397] (by decide) (by decide +kernel) (by decide +kernel)
-  · intro q mem
-    have h : ∀q∈([2,2,2,2,2,3,21397]:List ℕ), q=2 ∨ q=3 ∨ q=21397 := by decide +kernel
-    rcases h q mem with rfl|rfl|rfl
-    · exact c2
-    · exact c3
-    · exact c21397
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem c2054113 : Nat.Prime 2054113 := by norm_num
 
-theorem c2371351 : Nat.Prime 2371351 := by
-  apply certify 2371351 3 22 [2,3,5,5,15809] (by decide) (by decide +kernel) (by decide +kernel)
-  · intro q mem
-    have h : ∀q∈([2,3,5,5,15809]:List ℕ), q=2 ∨ q=3 ∨ q=5 ∨ q=15809 := by decide +kernel
-    rcases h q mem with rfl|rfl|rfl|rfl
-    · exact c2
-    · exact c3
-    · exact c5
-    · exact c15809
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem c2371351 : Nat.Prime 2371351 := by norm_num
 
-theorem c2690041 : Nat.Prime 2690041 := by
-  apply certify 2690041 11 22 [2,2,2,3,5,29,773] (by decide) (by decide +kernel) (by decide +kernel)
-  · intro q mem
-    have h : ∀q∈([2,2,2,3,5,29,773]:List ℕ), q=2 ∨ q=3 ∨ q=5 ∨ q=29 ∨ q=773 := by decide +kernel
-    rcases h q mem with rfl|rfl|rfl|rfl|rfl
-    · exact c2
-    · exact c3
-    · exact c5
-    · exact c29
-    · exact c773
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem c2690041 : Nat.Prime 2690041 := by norm_num
 
 theorem c20597041 : Nat.Prime 20597041 := by
   apply certify 20597041 7 25 [2,2,2,2,3,3,5,28607] (by decide) (by decide +kernel) (by decide +kernel)
@@ -623,14 +605,8 @@ private theorem prime_248021228059841 : Nat.Prime 248021228059841 := by
 
 private theorem prime_739 : Nat.Prime 739 := by norm_num
 
-private theorem prime_47297 : Nat.Prime 47297 := by
-  apply OMA.Eleven47Pratt.certify 47297 3 16 [2,2,2,2,2,2,739] (by decide) (by decide +kernel) (by decide +kernel)
-  · intro v vm
-    have h : ∀v∈([2,2,2,2,2,2,739]:List ℕ),v=2 ∨ v=739 := by decide +kernel
-    rcases h v vm with rfl|rfl
-    · exact OMA.Eleven47Certs.c2
-    · exact prime_739
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H1.R2.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_47297 : Nat.Prime 47297 := by norm_num
 
 private theorem prime_7883 : Nat.Prime 7883 := by norm_num
 

@@ -19,10 +19,8 @@ def P : List ℕ := [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]
 theorem prime_mem (p : ℕ) (hp : p.Prime) (h : p < 51) : p ∈ P := by
   interval_cases p <;> first | decide | (exfalso; revert hp; norm_num)
 
-theorem mem_prime : ∀ p ∈ P, p.Prime := by
-  intro p hp
-  simp only [P, List.mem_cons, List.not_mem_nil, or_false] at hp
-  rcases hp with h | h | h | h | h | h | h | h | h | h | h | h | h | h | h <;> subst h <;> norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/OeisA262781.conjecture_2.R2.H1.lean (proof of this lemma)
+theorem mem_prime : ∀ p ∈ P, p.Prime := by decide +kernel
 
 theorem chk1' : ∀ p ∈ P, ∀ q ∈ P, p * q ≤ 100 → p * q ∈ L := by
   decide +kernel

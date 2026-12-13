@@ -579,8 +579,9 @@ private lemma cast_used {i j : ℕ} (h : i = j) (w : Switch i) :
   subst j
   rfl
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/mo-466152.lean (proof of this lemma)
 lemma pow_two_mono {a b : ℕ} (h : a ≤ b) : 2^a ≤ (2:ℕ)^b :=
-  pow_le_pow_right₀ (by decide : 1 ≤ (2:ℕ)) h
+  Nat.pow_le_pow_right (by decide) h
 
 lemma psum_bound {s : Finset ℕ} {X : ℕ} (h : ∀ p ∈ s, p ≤ X) :
     psum s ≤ s.card*X := by
@@ -974,356 +975,59 @@ end MSE3720724
 
 namespace MSE3720724
 
-private theorem p10111 : Nat.Prime 10111 := by
-  apply lucas_primality 10111 12
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 10111 - 1 = 2^1 * (3^1 * (5^1 * (337^1))) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 3 ∨ q = 5 ∨ q = 337 := by
-      rcases hd with h0 | h1 | h2 | h3
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 3 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 5 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-      · have hp : Nat.Prime 337 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h3
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p10111 : Nat.Prime 10111 := by norm_num
 
-private theorem p10369 : Nat.Prime 10369 := by
-  apply lucas_primality 10369 13
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 10369 - 1 = 2^7 * (3^4) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 4 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 7 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 3 := by
-      rcases hd with h0 | h1
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 3 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-    rcases hqeq with rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p10369 : Nat.Prime 10369 := by norm_num
 
-private theorem p10607 : Nat.Prime 10607 := by
-  apply lucas_primality 10607 5
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 10607 - 1 = 2^1 * (5303^1) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 5303 := by
-      rcases hd with h0 | h1
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 5303 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-    rcases hqeq with rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p10607 : Nat.Prime 10607 := by norm_num
 
-private theorem p10739 : Nat.Prime 10739 := by
-  apply lucas_primality 10739 6
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 10739 - 1 = 2^1 * (7^1 * (13^1 * (59^1))) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 7 ∨ q = 13 ∨ q = 59 := by
-      rcases hd with h0 | h1 | h2 | h3
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 7 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 13 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-      · have hp : Nat.Prime 59 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h3
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p10739 : Nat.Prime 10739 := by norm_num
 
-private theorem p10937 : Nat.Prime 10937 := by
-  apply lucas_primality 10937 3
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 10937 - 1 = 2^3 * (1367^1) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 3 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 1367 := by
-      rcases hd with h0 | h1
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 1367 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-    rcases hqeq with rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p10937 : Nat.Prime 10937 := by norm_num
 
-private theorem p11003 : Nat.Prime 11003 := by
-  apply lucas_primality 11003 2
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 11003 - 1 = 2^1 * (5501^1) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 5501 := by
-      rcases hd with h0 | h1
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 5501 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-    rcases hqeq with rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p11003 : Nat.Prime 11003 := by norm_num
 
-private theorem p12373 : Nat.Prime 12373 := by
-  apply lucas_primality 12373 2
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 12373 - 1 = 2^2 * (3^1 * (1031^1)) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 2 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 3 ∨ q = 1031 := by
-      rcases hd with h0 | h1 | h2
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 3 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 1031 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos141.erdos_141.R1.H1.lean (proof of this lemma)
+private theorem p12373 : Nat.Prime 12373 := by norm_num
 
-private theorem p12697 : Nat.Prime 12697 := by
-  apply lucas_primality 12697 7
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 12697 - 1 = 2^3 * (3^1 * (23^2)) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 2 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 3 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 3 ∨ q = 23 := by
-      rcases hd with h0 | h1 | h2
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 3 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 23 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p12697 : Nat.Prime 12697 := by norm_num
 
-private theorem p12983 : Nat.Prime 12983 := by
-  apply lucas_primality 12983 5
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 12983 - 1 = 2^1 * (6491^1) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 6491 := by
-      rcases hd with h0 | h1
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 6491 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-    rcases hqeq with rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p12983 : Nat.Prime 12983 := by norm_num
 
-private theorem p13451 : Nat.Prime 13451 := by
-  apply lucas_primality 13451 2
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 13451 - 1 = 2^1 * (5^2 * (269^1)) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 2 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 5 ∨ q = 269 := by
-      rcases hd with h0 | h1 | h2
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 5 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 269 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p13451 : Nat.Prime 13451 := by norm_num
 
-private theorem p13577 : Nat.Prime 13577 := by
-  apply lucas_primality 13577 3
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 13577 - 1 = 2^3 * (1697^1) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 3 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 1697 := by
-      rcases hd with h0 | h1
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 1697 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-    rcases hqeq with rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p13577 : Nat.Prime 13577 := by norm_num
 
-private theorem p14009 : Nat.Prime 14009 := by
-  apply lucas_primality 14009 3
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 14009 - 1 = 2^3 * (17^1 * (103^1)) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 3 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 17 ∨ q = 103 := by
-      rcases hd with h0 | h1 | h2
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 17 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 103 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p14009 : Nat.Prime 14009 := by norm_num
 
-private theorem p14621 : Nat.Prime 14621 := by
-  apply lucas_primality 14621 2
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 14621 - 1 = 2^2 * (5^1 * (17^1 * (43^1))) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 2 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 5 ∨ q = 17 ∨ q = 43 := by
-      rcases hd with h0 | h1 | h2 | h3
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 5 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 17 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-      · have hp : Nat.Prime 43 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h3
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p14621 : Nat.Prime 14621 := by norm_num
 
-private theorem p15497 : Nat.Prime 15497 := by
-  apply lucas_primality 15497 3
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 15497 - 1 = 2^3 * (13^1 * (149^1)) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 3 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 13 ∨ q = 149 := by
-      rcases hd with h0 | h1 | h2
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 13 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 149 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p15497 : Nat.Prime 15497 := by norm_num
 
-private theorem p15889 : Nat.Prime 15889 := by
-  apply lucas_primality 15889 21
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 15889 - 1 = 2^4 * (3^1 * (331^1)) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 4 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 3 ∨ q = 331 := by
-      rcases hd with h0 | h1 | h2
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 3 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 331 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/OeisA38771.conjecture2.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem p15889 : Nat.Prime 15889 := by norm_num
 
-private theorem p16607 : Nat.Prime 16607 := by
-  apply lucas_primality 16607 5
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 16607 - 1 = 2^1 * (19^2 * (23^1)) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 2 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 19 ∨ q = 23 := by
-      rcases hd with h0 | h1 | h2
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 19 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 23 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p16607 : Nat.Prime 16607 := by norm_num
 
-private theorem p18773 : Nat.Prime 18773 := by
-  apply lucas_primality 18773 2
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 18773 - 1 = 2^2 * (13^1 * (19^2)) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 2 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 13 ∨ q = 19 := by
-      rcases hd with h0 | h1 | h2
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 13 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 19 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem p18773 : Nat.Prime 18773 := by norm_num
 
-private theorem p18919 : Nat.Prime 18919 := by
-  apply lucas_primality 18919 3
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 18919 - 1 = 2^1 * (3^2 * (1051^1)) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 2 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 3 ∨ q = 1051 := by
-      rcases hd with h0 | h1 | h2
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 3 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 1051 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem p18919 : Nat.Prime 18919 := by norm_num
 
 private theorem p20599 : Nat.Prime 20599 := by
   apply lucas_primality 20599 3
@@ -1497,31 +1201,8 @@ private theorem p24733 : Nat.Prime 24733 := by
         simp [hh]
     rcases hqeq with rfl | rfl | rfl <;> reduce_mod_char <;> decide
 
-private theorem p25117 : Nat.Prime 25117 := by
-  apply lucas_primality 25117 5
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 25117 - 1 = 2^2 * (3^1 * (7^1 * (13^1 * (23^1)))) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 2 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 3 ∨ q = 7 ∨ q = 13 ∨ q = 23 := by
-      rcases hd with h0 | h1 | h2 | h3 | h4
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 3 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 7 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-      · have hp : Nat.Prime 13 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h3
-        simp [hh]
-      · have hp : Nat.Prime 23 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h4
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/OeisA218656.conjecture_3.R1.H1.lean (proof of this lemma)
+private theorem p25117 : Nat.Prime 25117 := by norm_num
 
 private theorem p26227 : Nat.Prime 26227 := by
   apply lucas_primality 26227 3
@@ -1592,28 +1273,8 @@ private theorem p26833 : Nat.Prime 26833 := by
         simp [hh]
     rcases hqeq with rfl | rfl | rfl | rfl <;> reduce_mod_char <;> decide
 
-private theorem p26861 : Nat.Prime 26861 := by
-  apply lucas_primality 26861 2
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 26861 - 1 = 2^2 * (5^1 * (17^1 * (79^1))) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 2 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 5 ∨ q = 17 ∨ q = 79 := by
-      rcases hd with h0 | h1 | h2 | h3
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 5 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 17 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-      · have hp : Nat.Prime 79 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h3
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/OeisA218656.conjecture_3.R1.H1.lean (proof of this lemma)
+private theorem p26861 : Nat.Prime 26861 := by norm_num
 
 private theorem p26863 : Nat.Prime 26863 := by
   apply lucas_primality 26863 5
@@ -1658,25 +1319,8 @@ private theorem p27197 : Nat.Prime 27197 := by
         simp [hh]
     rcases hqeq with rfl | rfl | rfl <;> reduce_mod_char <;> decide
 
-private theorem p27883 : Nat.Prime 27883 := by
-  apply lucas_primality 27883 3
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 27883 - 1 = 2^1 * (3^2 * (1549^1)) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 2 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 3 ∨ q = 1549 := by
-      rcases hd with h0 | h1 | h2
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 3 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 1549 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem p27883 : Nat.Prime 27883 := by norm_num
 
 private theorem p28109 : Nat.Prime 28109 := by
   apply lucas_primality 28109 2
@@ -1821,28 +1465,8 @@ private theorem p38153 : Nat.Prime 38153 := by
         simp [hh]
     rcases hqeq with rfl | rfl | rfl <;> reduce_mod_char <;> decide
 
-private theorem p43691 : Nat.Prime 43691 := by
-  apply lucas_primality 43691 6
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 43691 - 1 = 2^1 * (5^1 * (17^1 * (257^1))) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 5 ∨ q = 17 ∨ q = 257 := by
-      rcases hd with h0 | h1 | h2 | h3
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 5 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 17 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-      · have hp : Nat.Prime 257 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h3
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H2.R3.H3.R2.H1.lean (proof of this lemma)
+private theorem p43691 : Nat.Prime 43691 := by norm_num
 
 private theorem p45757 : Nat.Prime 45757 := by
   apply lucas_primality 45757 2
@@ -2045,22 +1669,8 @@ private theorem p65551 : Nat.Prime 65551 := by
         simp [hh]
     rcases hqeq with rfl | rfl | rfl | rfl | rfl <;> reduce_mod_char <;> decide
 
-private theorem p65777 : Nat.Prime 65777 := by
-  apply lucas_primality 65777 3
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 65777 - 1 = 2^4 * (4111^1) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0), hq.prime.dvd_pow_iff_dvd (by decide : 4 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 4111 := by
-      rcases hd with h0 | h1
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 4111 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-    rcases hqeq with rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H3.R1.H1.R2.H2.R2.H2.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem p65777 : Nat.Prime 65777 := by norm_num
 
 private theorem p68863 : Nat.Prime 68863 := by
   apply lucas_primality 68863 3
@@ -3577,28 +3187,8 @@ private theorem p2753143 : Nat.Prime 2753143 := by
         simp [hh]
     rcases hqeq with rfl | rfl | rfl | rfl <;> reduce_mod_char <;> decide
 
-private theorem p2796203 : Nat.Prime 2796203 := by
-  apply lucas_primality 2796203 5
-  · reduce_mod_char
-  · intro q hq hd
-    have he : 2796203 - 1 = 2^1 * (23^1 * (89^1 * (683^1))) := by norm_num
-    rw [he] at hd
-    simp only [hq.dvd_mul, hq.prime.dvd_pow_iff_dvd (by decide : 1 ≠ 0)] at hd
-    have hqeq : q = 2 ∨ q = 23 ∨ q = 89 ∨ q = 683 := by
-      rcases hd with h0 | h1 | h2 | h3
-      · have hp : Nat.Prime 2 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h0
-        simp [hh]
-      · have hp : Nat.Prime 23 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h1
-        simp [hh]
-      · have hp : Nat.Prime 89 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h2
-        simp [hh]
-      · have hp : Nat.Prime 683 := by norm_num
-        have hh := (hp.dvd_iff_eq hq.ne_one).mp h3
-        simp [hh]
-    rcases hqeq with rfl | rfl | rfl | rfl <;> reduce_mod_char <;> decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H2.R3.H3.R2.H1.lean (proof of this lemma)
+private theorem p2796203 : Nat.Prime 2796203 := by norm_num
 
 private theorem p3146707 : Nat.Prime 3146707 := by
   apply lucas_primality 3146707 2

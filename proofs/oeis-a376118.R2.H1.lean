@@ -127,232 +127,84 @@ private theorem certifiedPrime (p a : ℕ) (L : List (ℕ × ℕ)) (hp : 1 < p)
     rwa [Nat.mod_eq_of_lt hp] at h2
 
 set_option maxRecDepth 10000 in
-private theorem prime10061 : Nat.Prime 10061 :=
-  certifiedPrime 10061 3 [(2, 2), (5, 1), (503, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime10061 : Nat.Prime 10061 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime10151 : Nat.Prime 10151 :=
-  certifiedPrime 10151 7 [(2, 1), (5, 2), (7, 1), (29, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime10151 : Nat.Prime 10151 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime10211 : Nat.Prime 10211 :=
-  certifiedPrime 10211 6 [(2, 1), (5, 1), (1021, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime10211 : Nat.Prime 10211 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime10301 : Nat.Prime 10301 :=
-  certifiedPrime 10301 2 [(2, 2), (5, 2), (103, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos141.erdos_141.R1.H1.lean (proof of this lemma)
+private theorem prime10301 : Nat.Prime 10301 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime10501 : Nat.Prime 10501 :=
-  certifiedPrime 10501 2 [(2, 2), (3, 1), (5, 3), (7, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime10501 : Nat.Prime 10501 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime11131 : Nat.Prime 11131 :=
-  certifiedPrime 11131 2 [(2, 1), (3, 1), (5, 1), (7, 1), (53, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime11131 : Nat.Prime 11131 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime11311 : Nat.Prime 11311 :=
-  certifiedPrime 11311 3 [(2, 1), (3, 1), (5, 1), (13, 1), (29, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/OeisA38771.conjecture2.R1.H1.R1.H3.lean (proof of this lemma)
+private theorem prime11311 : Nat.Prime 11311 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime11411 : Nat.Prime 11411 :=
-  certifiedPrime 11411 7 [(2, 1), (5, 1), (7, 1), (163, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime11411 : Nat.Prime 11411 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime11897 : Nat.Prime 11897 :=
-  certifiedPrime 11897 3 [(2, 3), (1487, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime11897 : Nat.Prime 11897 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime12037 : Nat.Prime 12037 :=
-  certifiedPrime 12037 5 [(2, 2), (3, 1), (17, 1), (59, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime12037 : Nat.Prime 12037 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime12101 : Nat.Prime 12101 :=
-  certifiedPrime 12101 3 [(2, 2), (5, 2), (11, 2)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime12101 : Nat.Prime 12101 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime12379 : Nat.Prime 12379 :=
-  certifiedPrime 12379 2 [(2, 1), (3, 1), (2063, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime12379 : Nat.Prime 12379 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime12611 : Nat.Prime 12611 :=
-  certifiedPrime 12611 2 [(2, 1), (5, 1), (13, 1), (97, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime12611 : Nat.Prime 12611 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime13331 : Nat.Prime 13331 :=
-  certifiedPrime 13331 2 [(2, 1), (5, 1), (31, 1), (43, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime13331 : Nat.Prime 13331 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime15551 : Nat.Prime 15551 :=
-  certifiedPrime 15551 7 [(2, 1), (5, 2), (311, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime15551 : Nat.Prime 15551 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime15773 : Nat.Prime 15773 :=
-  certifiedPrime 15773 2 [(2, 2), (3943, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime15773 : Nat.Prime 15773 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime16619 : Nat.Prime 16619 :=
-  certifiedPrime 16619 2 [(2, 1), (7, 1), (1187, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime16619 : Nat.Prime 16619 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime17627 : Nat.Prime 17627 :=
-  certifiedPrime 17627 2 [(2, 1), (7, 1), (1259, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime17627 : Nat.Prime 17627 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime17939 : Nat.Prime 17939 :=
-  certifiedPrime 17939 2 [(2, 1), (8969, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime17939 : Nat.Prime 17939 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime18181 : Nat.Prime 18181 :=
-  certifiedPrime 18181 2 [(2, 2), (3, 2), (5, 1), (101, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime18181 : Nat.Prime 18181 := by norm_num
 
 set_option maxRecDepth 10000 in
 private theorem prime20707 : Nat.Prime 20707 :=
@@ -390,14 +242,8 @@ private theorem prime23369 : Nat.Prime 23369 :=
     ) (by decide +kernel)
 
 set_option maxRecDepth 10000 in
-private theorem prime25601 : Nat.Prime 25601 :=
-  certifiedPrime 25601 3 [(2, 10), (5, 2)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H1.R2.H2.R1.H1.lean (proof of this lemma)
+private theorem prime25601 : Nat.Prime 25601 := by norm_num
 
 set_option maxRecDepth 10000 in
 private theorem prime26501 : Nat.Prime 26501 :=
@@ -445,25 +291,12 @@ private theorem prime32323 : Nat.Prime 32323 :=
     ) (by decide +kernel)
 
 set_option maxRecDepth 10000 in
-private theorem prime33377 : Nat.Prime 33377 :=
-  certifiedPrime 33377 5 [(2, 5), (7, 1), (149, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/OeisA38771.conjecture2.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime33377 : Nat.Prime 33377 := by norm_num
 
 set_option maxRecDepth 10000 in
-private theorem prime33569 : Nat.Prime 33569 :=
-  certifiedPrime 33569 3 [(2, 5), (1049, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime33569 : Nat.Prime 33569 := by norm_num
 
 set_option maxRecDepth 10000 in
 private theorem prime33589 : Nat.Prime 33589 :=
@@ -524,16 +357,8 @@ private theorem prime42407 : Nat.Prime 42407 :=
     ) (by decide +kernel)
 
 set_option maxRecDepth 10000 in
-private theorem prime42643 : Nat.Prime 42643 :=
-  certifiedPrime 42643 2 [(2, 1), (3, 2), (23, 1), (103, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/OeisA117545.conjecture.R1.H1.lean (proof of this lemma)
+private theorem prime42643 : Nat.Prime 42643 := by norm_num
 
 set_option maxRecDepth 10000 in
 private theorem prime43271 : Nat.Prime 43271 :=
@@ -558,16 +383,8 @@ private theorem prime45191 : Nat.Prime 45191 :=
     ) (by decide +kernel)
 
 set_option maxRecDepth 10000 in
-private theorem prime48571 : Nat.Prime 48571 :=
-  certifiedPrime 48571 2 [(2, 1), (3, 1), (5, 1), (1619, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/OeisA38771.conjecture2.R1.H1.R1.H3.lean (proof of this lemma)
+private theorem prime48571 : Nat.Prime 48571 := by norm_num
 
 set_option maxRecDepth 10000 in
 private theorem prime56779 : Nat.Prime 56779 :=
@@ -854,15 +671,8 @@ private theorem prime534101 : Nat.Prime 534101 :=
     ) (by decide +kernel)
 
 set_option maxRecDepth 10000 in
-private theorem prime540509 : Nat.Prime 540509 :=
-  certifiedPrime 540509 2 [(2, 2), (163, 1), (829, 1)] (by decide) (by
-    intro r hr
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hr
-    rcases hr with rfl | rfl | rfl
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    · exact (by norm_num1)
-    ) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/OeisA38771.conjecture2.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem prime540509 : Nat.Prime 540509 := by norm_num
 
 set_option maxRecDepth 10000 in
 private theorem prime605051 : Nat.Prime 605051 :=

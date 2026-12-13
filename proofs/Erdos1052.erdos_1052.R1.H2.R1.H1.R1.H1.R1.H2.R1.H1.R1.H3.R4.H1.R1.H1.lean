@@ -57,40 +57,8 @@ theorem pow_eq_residue_ne (m a fuel e r : ℕ) (he : e < 2 ^ fuel)
 
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 1000000 in
-theorem prime_2690041 : Nat.Prime 2690041 := by
-  apply lucas_primality 2690041 (a := (11 : ZMod 2690041))
-  · change ((11 : ℕ) : ZMod 2690041) ^ 2690040 = ((1 : ℕ) : ZMod 2690041)
-    exact pow_eq_residue 2690041 11 22 2690040 1 (by decide +kernel) (by decide +kernel)
-  · intro q hq hd
-    change q ∣ 2690040 at hd
-    change q ∣ 2 ^ 3 * (3 * (5 * (29 * (773)))) at hd
-    simp only [hq.dvd_mul] at hd
-    rcases hd with hd | hd | hd | hd | hd
-    · have hp : Nat.Prime 2 := by norm_num
-      have hd := hq.dvd_of_dvd_pow hd
-      have hq' := (Nat.prime_dvd_prime_iff_eq hq hp).mp hd
-      subst q
-      exact pow_eq_residue_ne 2690041 11 21 1345020 2690040 (by decide +kernel) (by decide +kernel) (by decide +kernel)
-
-    · have hp : Nat.Prime 3 := by norm_num
-      have hq' := (Nat.prime_dvd_prime_iff_eq hq hp).mp hd
-      subst q
-      exact pow_eq_residue_ne 2690041 11 20 896680 1739607 (by decide +kernel) (by decide +kernel) (by decide +kernel)
-
-    · have hp : Nat.Prime 5 := by norm_num
-      have hq' := (Nat.prime_dvd_prime_iff_eq hq hp).mp hd
-      subst q
-      exact pow_eq_residue_ne 2690041 11 20 538008 2007852 (by decide +kernel) (by decide +kernel) (by decide +kernel)
-
-    · have hp : Nat.Prime 29 := by norm_num
-      have hq' := (Nat.prime_dvd_prime_iff_eq hq hp).mp hd
-      subst q
-      exact pow_eq_residue_ne 2690041 11 17 92760 2649016 (by decide +kernel) (by decide +kernel) (by decide +kernel)
-
-    · have hp : Nat.Prime 773 := by norm_num
-      have hq' := (Nat.prime_dvd_prime_iff_eq hq hp).mp hd
-      subst q
-      exact pow_eq_residue_ne 2690041 11 12 3480 1374060 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem prime_2690041 : Nat.Prime 2690041 := by norm_num
 
 theorem prime_214457 : Nat.Prime 214457 := by norm_num
 
@@ -207,30 +175,8 @@ theorem prime_21397 : Nat.Prime 21397 := by norm_num
 
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 1000000 in
-theorem prime_2054113 : Nat.Prime 2054113 := by
-  apply lucas_primality 2054113 (a := (5 : ZMod 2054113))
-  · change ((5 : ℕ) : ZMod 2054113) ^ 2054112 = ((1 : ℕ) : ZMod 2054113)
-    exact pow_eq_residue 2054113 5 21 2054112 1 (by decide +kernel) (by decide +kernel)
-  · intro q hq hd
-    change q ∣ 2054112 at hd
-    change q ∣ 2 ^ 5 * (3 * (21397)) at hd
-    simp only [hq.dvd_mul] at hd
-    rcases hd with hd | hd | hd
-    · have hp : Nat.Prime 2 := by norm_num
-      have hd := hq.dvd_of_dvd_pow hd
-      have hq' := (Nat.prime_dvd_prime_iff_eq hq hp).mp hd
-      subst q
-      exact pow_eq_residue_ne 2054113 5 20 1027056 2054112 (by decide +kernel) (by decide +kernel) (by decide +kernel)
-
-    · have hp : Nat.Prime 3 := by norm_num
-      have hq' := (Nat.prime_dvd_prime_iff_eq hq hp).mp hd
-      subst q
-      exact pow_eq_residue_ne 2054113 5 20 684704 1318707 (by decide +kernel) (by decide +kernel) (by decide +kernel)
-
-    · have hp : Nat.Prime 21397 := prime_21397
-      have hq' := (Nat.prime_dvd_prime_iff_eq hq hp).mp hd
-      subst q
-      exact pow_eq_residue_ne 2054113 5 7 96 75657 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem prime_2054113 : Nat.Prime 2054113 := by norm_num
 
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 1000000 in
@@ -497,35 +443,8 @@ theorem prime_15809 : Nat.Prime 15809 := by norm_num
 
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 1000000 in
-theorem prime_2371351 : Nat.Prime 2371351 := by
-  apply lucas_primality 2371351 (a := (3 : ZMod 2371351))
-  · change ((3 : ℕ) : ZMod 2371351) ^ 2371350 = ((1 : ℕ) : ZMod 2371351)
-    exact pow_eq_residue 2371351 3 22 2371350 1 (by decide +kernel) (by decide +kernel)
-  · intro q hq hd
-    change q ∣ 2371350 at hd
-    change q ∣ 2 * (3 * (5 ^ 2 * (15809))) at hd
-    simp only [hq.dvd_mul] at hd
-    rcases hd with hd | hd | hd | hd
-    · have hp : Nat.Prime 2 := by norm_num
-      have hq' := (Nat.prime_dvd_prime_iff_eq hq hp).mp hd
-      subst q
-      exact pow_eq_residue_ne 2371351 3 21 1185675 2371350 (by decide +kernel) (by decide +kernel) (by decide +kernel)
-
-    · have hp : Nat.Prime 3 := by norm_num
-      have hq' := (Nat.prime_dvd_prime_iff_eq hq hp).mp hd
-      subst q
-      exact pow_eq_residue_ne 2371351 3 20 790450 1795040 (by decide +kernel) (by decide +kernel) (by decide +kernel)
-
-    · have hp : Nat.Prime 5 := by norm_num
-      have hd := hq.dvd_of_dvd_pow hd
-      have hq' := (Nat.prime_dvd_prime_iff_eq hq hp).mp hd
-      subst q
-      exact pow_eq_residue_ne 2371351 3 19 474270 2338105 (by decide +kernel) (by decide +kernel) (by decide +kernel)
-
-    · have hp : Nat.Prime 15809 := prime_15809
-      have hq' := (Nat.prime_dvd_prime_iff_eq hq hp).mp hd
-      subst q
-      exact pow_eq_residue_ne 2371351 3 8 150 488128 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem prime_2371351 : Nat.Prime 2371351 := by norm_num
 
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 1000000 in

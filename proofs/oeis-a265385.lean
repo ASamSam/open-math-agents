@@ -5,6 +5,7 @@ open OMA.S_oeis_a265385
 
 namespace A265385D
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a265387.lean (proof of this lemma)
 lemma gray_hi (L x : ℕ) (h1 : 2 * 2 ^ L ≤ x) (h2 : x < 3 * 2 ^ L) :
     3 * 2 ^ L ≤ Nat.xor x (x / 2) ∧ Nat.xor x (x / 2) < 4 * 2 ^ L := by
   have hp : 0 < 2 ^ L := by positivity
@@ -16,13 +17,8 @@ lemma gray_hi (L x : ℕ) (h1 : 2 * 2 ^ L ≤ x) (h2 : x < 3 * 2 ^ L) :
     change (x ^^^ x / 2) / 2 ^ L = 3
     rw [Nat.xor_div_two_pow, hq1, hq2]
     decide
-  have hr : Nat.xor x (x / 2) % 2 ^ L < 2 ^ L := Nat.mod_lt _ hp
-  have hd := Nat.div_add_mod (Nat.xor x (x / 2)) (2 ^ L)
-  rw [hz] at hd
-  generalize Nat.xor x (x / 2) % 2 ^ L = r at hr hd
-  generalize Nat.xor x (x / 2) = z at hd ⊢
-  generalize 2 ^ L = P at hr hd ⊢
-  constructor <;> omega
+  have := (Nat.div_eq_iff hp).mp hz
+  omega
 
 lemma lim2 (f : ℕ → ℝ) (c1 c2 : ℝ) (hc1 : 0 < c1) (hc12 : c1 ≤ c2) (N : ℕ)
     (h : ∀ n ≥ N, c1 * 2 ^ n ≤ f n ∧ f n ≤ c2 * 2 ^ n) :

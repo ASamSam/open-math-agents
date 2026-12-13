@@ -61,48 +61,28 @@ theorem lucas {n : ℕ} (a : ZMod n) (L : List ℕ) (fact : L.prod=n-1) (pr : pr
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_2141 : Nat.Prime 2141 := by
-  apply lucas (2:ZMod 2141) [2,2,5,107] (by decide +kernel)
-  · exact ⟨(by norm_num),(by norm_num),(by norm_num),(by norm_num),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/OeisA218656.conjecture_3.R1.H1.lean (proof of this lemma)
+theorem prime_2141 : Nat.Prime 2141 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_2593 : Nat.Prime 2593 := by
-  apply lucas (7:ZMod 2593) [2,2,2,2,2,3,3,3,3] (by decide +kernel)
-  · exact ⟨(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem prime_2593 : Nat.Prime 2593 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_2677 : Nat.Prime 2677 := by
-  apply lucas (2:ZMod 2677) [2,2,3,223] (by decide +kernel)
-  · exact ⟨(by norm_num),(by norm_num),(by norm_num),(by norm_num),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem prime_2677 : Nat.Prime 2677 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_5519 : Nat.Prime 5519 := by
-  apply lucas (13:ZMod 5519) [2,31,89] (by decide +kernel)
-  · exact ⟨(by norm_num),(by norm_num),(by norm_num),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R2.H1.R1.H3.R1.H3.R1.H3.R1.H1.lean (proof of this lemma)
+theorem prime_5519 : Nat.Prime 5519 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_10709 : Nat.Prime 10709 := by
-  apply lucas (2:ZMod 10709) [2,2,2677] (by decide +kernel)
-  · exact ⟨(by norm_num),(by norm_num),prime_2677,trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+theorem prime_10709 : Nat.Prime 10709 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
@@ -133,12 +113,8 @@ theorem prime_30649 : Nat.Prime 30649 := by
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_42839 : Nat.Prime 42839 := by
-  apply lucas (11:ZMod 42839) [2,21419] (by decide +kernel)
-  · exact ⟨(by norm_num),prime_21419,trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/OeisA38771.conjecture2.R1.H1.R1.H1.lean (proof of this lemma)
+theorem prime_42839 : Nat.Prime 42839 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
@@ -151,12 +127,8 @@ theorem prime_668867 : Nat.Prime 668867 := by
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_786433 : Nat.Prime 786433 := by
-  apply lucas (10:ZMod 786433) [2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3] (by decide +kernel)
-  · exact ⟨(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),(by norm_num),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H1.R2.H2.R1.H1.lean (proof of this lemma)
+theorem prime_786433 : Nat.Prime 786433 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
@@ -472,102 +444,58 @@ open FiveLayerPratt (lucas)
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_3203 : Nat.Prime 3203 := by
-  apply lucas (2:ZMod 3203) [2,1601] (by decide +kernel)
-  · exact ⟨(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 1601),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+theorem prime_3203 : Nat.Prime 3203 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_3643 : Nat.Prime 3643 := by
-  apply lucas (2:ZMod 3643) [2,3,607] (by decide +kernel)
-  · exact ⟨(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 3),(by norm_num : Nat.Prime 607),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem prime_3643 : Nat.Prime 3643 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_5231 : Nat.Prime 5231 := by
-  apply lucas (7:ZMod 5231) [2,5,523] (by decide +kernel)
-  · exact ⟨(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 5),(by norm_num : Nat.Prime 523),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+theorem prime_5231 : Nat.Prime 5231 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_5953 : Nat.Prime 5953 := by
-  apply lucas (7:ZMod 5953) [2,2,2,2,2,2,3,31] (by decide +kernel)
-  · exact ⟨(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 3),(by norm_num : Nat.Prime 31),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/OeisA38771.conjecture2.R1.H1.R1.H1.lean (proof of this lemma)
+theorem prime_5953 : Nat.Prime 5953 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_8287 : Nat.Prime 8287 := by
-  apply lucas (3:ZMod 8287) [2,3,1381] (by decide +kernel)
-  · exact ⟨(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 3),(by norm_num : Nat.Prime 1381),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+theorem prime_8287 : Nat.Prime 8287 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_9769 : Nat.Prime 9769 := by
-  apply lucas (13:ZMod 9769) [2,2,2,3,11,37] (by decide +kernel)
-  · exact ⟨(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 3),(by norm_num : Nat.Prime 11),(by norm_num : Nat.Prime 37),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+theorem prime_9769 : Nat.Prime 9769 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_10781 : Nat.Prime 10781 := by
-  apply lucas (10:ZMod 10781) [2,2,5,7,7,11] (by decide +kernel)
-  · exact ⟨(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 5),(by norm_num : Nat.Prime 7),(by norm_num : Nat.Prime 7),(by norm_num : Nat.Prime 11),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem prime_10781 : Nat.Prime 10781 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_12211 : Nat.Prime 12211 := by
-  apply lucas (2:ZMod 12211) [2,3,5,11,37] (by decide +kernel)
-  · exact ⟨(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 3),(by norm_num : Nat.Prime 5),(by norm_num : Nat.Prime 11),(by norm_num : Nat.Prime 37),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+theorem prime_12211 : Nat.Prime 12211 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_12409 : Nat.Prime 12409 := by
-  apply lucas (7:ZMod 12409) [2,2,2,3,11,47] (by decide +kernel)
-  · exact ⟨(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 3),(by norm_num : Nat.Prime 11),(by norm_num : Nat.Prime 47),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+theorem prime_12409 : Nat.Prime 12409 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_15907 : Nat.Prime 15907 := by
-  apply lucas (2:ZMod 15907) [2,3,11,241] (by decide +kernel)
-  · exact ⟨(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 3),(by norm_num : Nat.Prime 11),(by norm_num : Nat.Prime 241),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a325116.lean (proof of this lemma)
+theorem prime_15907 : Nat.Prime 15907 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in
-theorem prime_17183 : Nat.Prime 17183 := by
-  apply lucas (5:ZMod 17183) [2,11,11,71] (by decide +kernel)
-  · exact ⟨(by norm_num : Nat.Prime 2),(by norm_num : Nat.Prime 11),(by norm_num : Nat.Prime 11),(by norm_num : Nat.Prime 71),trivial⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+theorem prime_17183 : Nat.Prime 17183 := by norm_num
 
 set_option maxRecDepth 8000 in
 set_option maxHeartbeats 5000000 in

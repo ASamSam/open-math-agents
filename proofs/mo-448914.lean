@@ -59,27 +59,9 @@ private lemma cos_le_exp_neg_sq_div_two (x : ℝ) (hx : |x| ≤ 1) :
     _ ≤ Real.exp (-y ^ 2 / 2) * 1 := mul_le_mul_of_nonneg_left hle (Real.exp_pos _).le
     _ = Real.exp (-y ^ 2 / 2) := mul_one _
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a330996.lean (proof of this lemma)
 private lemma one_sub_sq_div_two_le_cos (x : ℝ) : 1 - x ^ 2 / 2 ≤ Real.cos x := by
-  suffices h : ∀ y : ℝ, 0 ≤ y → 1 - y ^ 2 / 2 ≤ Real.cos y by
-    simpa [Real.cos_abs, sq_abs] using h |x| (abs_nonneg x)
-  let g₄ : ℝ → ℝ := fun y => Real.cos y - (1 - y ^ 2 / 2)
-  have hg₄ : MonotoneOn g₄ (Set.Ici 0) := by
-    refine monotoneOn_of_deriv_nonneg (convex_Ici 0) (by fun_prop)
-      (fun y _ => (Real.differentiableAt_cos.fun_sub
-        ((differentiableAt_const 1).fun_sub ((differentiableAt_id.pow 2).div_const 2))).differentiableWithinAt)
-      fun y hy => ?_
-    have hy' : 0 ≤ y := Set.mem_Ici.mp (interior_subset hy)
-    have hd : HasDerivAt g₄ (y - Real.sin y) y := by
-      have h2 : HasDerivAt (fun y : ℝ => 1 - y ^ 2 / 2) (-y) y :=
-        ((hasDerivAt_const y 1).fun_sub ((hasDerivAt_pow 2 y).div_const 2)).congr_deriv (by ring)
-      exact ((Real.hasDerivAt_cos y).fun_sub h2).congr_deriv (by ring)
-    rw [hd.deriv]
-    exact sub_nonneg.mpr (Real.sin_le hy')
-  intro y hy
-  have h0 := hg₄ (Set.mem_Ici.mpr le_rfl) (Set.mem_Ici.mpr hy) hy
-  dsimp [g₄] at h0
-  norm_num at h0
-  linarith
+  linarith [Real.one_sub_sq_div_two_le_cos (x := x)]
 
 private lemma exp_neg_sq_div_two_sub_cos_le (x : ℝ) :
     Real.exp (-x ^ 2 / 2) - Real.cos x ≤ x ^ 4 / 8 := by

@@ -76,26 +76,15 @@ private lemma card_divisors_mul_prime_pow {p e m : ℕ} (hp : p.Prime)
   rw [Nat.Coprime.card_divisors_mul hcop, ← ArithmeticFunction.sigma_zero_apply (p ^ e),
     ArithmeticFunction.sigma_zero_apply_prime_pow hp]
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a171783.lean (proof of this lemma)
 private lemma card_divisors_prime_pow {p e : ℕ} (hp : p.Prime) :
     (p ^ e).divisors.card = e + 1 := by
-  rw [← ArithmeticFunction.sigma_zero_apply, ArithmeticFunction.sigma_zero_apply_prime_pow hp]
+  rw [Nat.divisors_prime_pow hp, Finset.card_map, Finset.card_range]
 
 end OMAPrattHelper
 
-private theorem prime_15121 : Nat.Prime 15121 := by
-  apply lucas_from_pow_factors 15121 11 [(2, 4), (3, 3), (5, 1), (7, 1)]
-  · norm_num
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl | rfl
-    · norm_num
-    · norm_num
-    · norm_num
-    · norm_num
-  · decide +kernel
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl | rfl <;> decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_15121 : Nat.Prime 15121 := by norm_num
 
 private theorem prime_228797 : Nat.Prime 228797 := by
   apply lucas_from_pow_factors 228797 2 [(2, 2), (47, 1), (1217, 1)]
@@ -241,18 +230,8 @@ private theorem prime_66525451799 : Nat.Prime 66525451799 := by
     simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
     rcases hx with rfl | rfl | rfl <;> decide +kernel
 
-private theorem prime_11549 : Nat.Prime 11549 := by
-  apply lucas_from_pow_factors 11549 2 [(2, 2), (2887, 1)]
-  · norm_num
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl
-    · norm_num
-    · norm_num
-  · decide +kernel
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl <;> decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_11549 : Nat.Prime 11549 := by norm_num
 
 private theorem prime_23099 : Nat.Prime 23099 := by
   apply lucas_from_pow_factors 23099 2 [(2, 1), (11549, 1)]
@@ -384,18 +363,8 @@ private theorem prime_1006760283375739 : Nat.Prime 1006760283375739 := by
     simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
     rcases hx with rfl | rfl | rfl <;> decide +kernel
 
-private theorem prime_11273 : Nat.Prime 11273 := by
-  apply lucas_from_pow_factors 11273 3 [(2, 3), (1409, 1)]
-  · norm_num
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl
-    · norm_num
-    · norm_num
-  · decide +kernel
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl <;> decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_11273 : Nat.Prime 11273 := by norm_num
 
 private theorem prime_29814034977121 : Nat.Prime 29814034977121 := by
   apply lucas_from_pow_factors 29814034977121 11 [(2, 5), (3, 1), (5, 1), (17, 1), (101, 1), (3209, 1), (11273, 1)]
@@ -478,35 +447,11 @@ private theorem prime_1142062882646789161 : Nat.Prime 1142062882646789161 := by
     simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
     rcases hx with rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> decide +kernel
 
-private theorem prime_13711 : Nat.Prime 13711 := by
-  apply lucas_from_pow_factors 13711 6 [(2, 1), (3, 1), (5, 1), (457, 1)]
-  · norm_num
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl | rfl
-    · norm_num
-    · norm_num
-    · norm_num
-    · norm_num
-  · decide +kernel
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl | rfl <;> decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_13711 : Nat.Prime 13711 := by norm_num
 
-private theorem prime_39631 : Nat.Prime 39631 := by
-  apply lucas_from_pow_factors 39631 3 [(2, 1), (3, 1), (5, 1), (1321, 1)]
-  · norm_num
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl | rfl
-    · norm_num
-    · norm_num
-    · norm_num
-    · norm_num
-  · decide +kernel
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl | rfl <;> decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a325116.lean (proof of this lemma)
+private theorem prime_39631 : Nat.Prime 39631 := by norm_num
 
 private theorem prime_3488241359 : Nat.Prime 3488241359 := by
   apply lucas_from_pow_factors 3488241359 7 [(2, 1), (7, 1), (6287, 1), (39631, 1)]
@@ -868,50 +813,14 @@ private theorem prime_191631424048241218456379 : Nat.Prime 191631424048241218456
     simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
     rcases hx with rfl | rfl | rfl <;> decide +kernel
 
-private theorem prime_10711 : Nat.Prime 10711 := by
-  apply lucas_from_pow_factors 10711 3 [(2, 1), (3, 2), (5, 1), (7, 1), (17, 1)]
-  · norm_num
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl | rfl | rfl
-    · norm_num
-    · norm_num
-    · norm_num
-    · norm_num
-    · norm_num
-  · decide +kernel
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl | rfl | rfl <;> decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_10711 : Nat.Prime 10711 := by norm_num
 
-private theorem prime_17021 : Nat.Prime 17021 := by
-  apply lucas_from_pow_factors 17021 2 [(2, 2), (5, 1), (23, 1), (37, 1)]
-  · norm_num
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl | rfl
-    · norm_num
-    · norm_num
-    · norm_num
-    · norm_num
-  · decide +kernel
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl | rfl <;> decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_17021 : Nat.Prime 17021 := by norm_num
 
-private theorem prime_16979 : Nat.Prime 16979 := by
-  apply lucas_from_pow_factors 16979 2 [(2, 1), (13, 1), (653, 1)]
-  · norm_num
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl
-    · norm_num
-    · norm_num
-    · norm_num
-  · decide +kernel
-  · intro x hx
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl <;> decide +kernel
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_16979 : Nat.Prime 16979 := by norm_num
 
 private theorem prime_13243621 : Nat.Prime 13243621 := by
   apply lucas_from_pow_factors 13243621 2 [(2, 2), (3, 1), (5, 1), (13, 1), (16979, 1)]

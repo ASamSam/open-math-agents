@@ -11,20 +11,10 @@ import Mathlib
 
 namespace OMA.R_WeierstrassCurve_Affine_Rat_weakBSD_R3_H1_R3_H1_R1_H2
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/WeierstrassCurve.Affine.Rat.weakBSD.R3.H1.R3.H1.R1.H1.lean (proof of this lemma)
 lemma divisorsAntidiagonal_card_eq_divisors_card (n : ℕ) :
     n.divisorsAntidiagonal.card = n.divisors.card := by
-  refine Finset.card_bij (fun ab _ ↦ ab.1) (fun ab hab ↦ ?_) (fun a₁ h₁ a₂ h₂ h ↦ ?_)
-    (fun d hd ↦ ?_)
-  · exact Nat.mem_divisors.mpr ⟨dvd_of_mul_right_eq _ (Nat.mem_divisorsAntidiagonal.mp hab).1,
-      (Nat.mem_divisorsAntidiagonal.mp hab).2⟩
-  · obtain ⟨h1, hne⟩ := Nat.mem_divisorsAntidiagonal.mp h₁
-    obtain ⟨h2, _⟩ := Nat.mem_divisorsAntidiagonal.mp h₂
-    have ha1 : a₁.1 ≠ 0 := left_ne_zero_of_mul (h1.symm ▸ hne)
-    ext
-    · exact h
-    · exact Nat.eq_of_mul_eq_mul_left (Nat.pos_of_ne_zero ha1) (by rw [h1, h, h2])
-  · obtain ⟨⟨k, hk⟩, hne⟩ := Nat.mem_divisors.mp hd
-    exact ⟨(d, k), Nat.mem_divisorsAntidiagonal.mpr ⟨hk.symm, hne⟩, rfl⟩
+  rw [← Nat.map_div_right_divisors, Finset.card_map]
 
 lemma prime_power_divisor_bound {p k : ℕ} (hp : p.Prime) {ε : ℝ} (hε : 0 < ε) :
     (k : ℝ) + 1 ≤ (1 / (ε * Real.log 2) + 1) * ((p ^ k : ℕ) : ℝ) ^ ε := by
