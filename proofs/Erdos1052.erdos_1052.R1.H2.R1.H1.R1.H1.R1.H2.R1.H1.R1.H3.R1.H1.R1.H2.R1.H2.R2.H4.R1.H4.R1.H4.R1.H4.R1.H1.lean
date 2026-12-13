@@ -123,11 +123,10 @@ theorem sum_udiv_eq_prod {n : ℕ} (hn : n ≠ 0) :
     (fun S hS => primeFactors_ppart (Finset.mem_powerset.mp hS))
     (fun d hd => eq_ppart_of_mem_udiv hd)
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H1.R3.H3.lean (proof of this lemma)
 theorem prod_primeFactors_pow_self {n : ℕ} (hn : n ≠ 0) :
     ∏ p ∈ n.primeFactors, p ^ n.factorization p = n :=
-  (eq_ppart_of_mem_udiv (self_mem_udiv hn)).symm
-
--- Balance equation: for a unitary perfect n the product of (1 + p^a) over p^a || n is 2 * n.
+  Nat.prod_factorization_pow_eq_self hn
 theorem prod_eq_two_mul {n : ℕ} (h : Erdos1052.IsUnitaryPerfect n) :
     ∏ p ∈ n.primeFactors, (1 + p ^ n.factorization p) = 2 * n := by
   obtain ⟨hpos, hs⟩ := sum_udiv_of_isUnitaryPerfect h
@@ -257,80 +256,27 @@ private theorem contra_dup {n q1 q2 r : ℕ} (hn : Erdos1052.IsUnitaryPerfect n)
     (hr.coprime_iff_not_dvd.mpr (fun h => hr2 ((Nat.prime_dvd_prime_iff_eq hr Nat.prime_two).mp h)))
   exact hr3 ((hiff r).mp ⟨hr, hr2, hcop.dvd_of_dvd_mul_left hr2_2n⟩)
 
-private theorem prime_5 : Nat.Prime 5 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos64.erdos_64.R1.H1.R1.H1.R1.H2.R3.H1.R2.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_5 : Nat.Prime 5 := by decide
 
-private theorem prime_11 : Nat.Prime 11 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_11 : Nat.Prime 11 := by
+  decide
 
-private theorem prime_43 : Nat.Prime 43 := by norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_43 : Nat.Prime 43 := by
+  decide
 
 private theorem prime_257 : Nat.Prime 257 := by norm_num
 
-private theorem prime_4289 : Nat.Prime 4289 := by
-  refine lucas_primality 4289 (3 : ZMod 4289) ?_ (fun q hq hd => ?_)
-  · reduce_mod_char
-  · have e : 4289 - 1 = [2 ^ 6, 67 ^ 1].prod := by norm_num
-    rw [e] at hd
-    obtain ⟨x, hx, hqx⟩ := (Prime.dvd_prod_iff hq.prime).mp hd
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl
-    · have h1 := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
-      subst h1
-      rw [show (4289 - 1) / 2 = 2144 from by norm_num]
-      exact zmod_pow_ne_one (r := 4288) (by push_cast; reduce_mod_char) (by norm_num) (by norm_num)
-    · have h1 := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
-      subst h1
-      rw [show (4289 - 1) / 67 = 64 from by norm_num]
-      exact zmod_pow_ne_one (r := 119) (by push_cast; reduce_mod_char) (by norm_num) (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H1.R2.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_4289 : Nat.Prime 4289 := by norm_num
 
-private theorem prime_19777 : Nat.Prime 19777 := by
-  refine lucas_primality 19777 (11 : ZMod 19777) ?_ (fun q hq hd => ?_)
-  · reduce_mod_char
-  · have e : 19777 - 1 = [2 ^ 6, 3 ^ 1, 103 ^ 1].prod := by norm_num
-    rw [e] at hd
-    obtain ⟨x, hx, hqx⟩ := (Prime.dvd_prod_iff hq.prime).mp hd
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl
-    · have h1 := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
-      subst h1
-      rw [show (19777 - 1) / 2 = 9888 from by norm_num]
-      exact zmod_pow_ne_one (r := 19776) (by push_cast; reduce_mod_char) (by norm_num) (by norm_num)
-    · have h1 := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
-      subst h1
-      rw [show (19777 - 1) / 3 = 6592 from by norm_num]
-      exact zmod_pow_ne_one (r := 5630) (by push_cast; reduce_mod_char) (by norm_num) (by norm_num)
-    · have h1 := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
-      subst h1
-      rw [show (19777 - 1) / 103 = 192 from by norm_num]
-      exact zmod_pow_ne_one (r := 9895) (by push_cast; reduce_mod_char) (by norm_num) (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_19777 : Nat.Prime 19777 := by norm_num
 
-private theorem prime_744721 : Nat.Prime 744721 := by
-  refine lucas_primality 744721 (33 : ZMod 744721) ?_ (fun q hq hd => ?_)
-  · reduce_mod_char
-  · have e : 744721 - 1 = [2 ^ 4, 3 ^ 1, 5 ^ 1, 29 ^ 1, 107 ^ 1].prod := by norm_num
-    rw [e] at hd
-    obtain ⟨x, hx, hqx⟩ := (Prime.dvd_prod_iff hq.prime).mp hd
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hx
-    rcases hx with rfl | rfl | rfl | rfl | rfl
-    · have h1 := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
-      subst h1
-      rw [show (744721 - 1) / 2 = 372360 from by norm_num]
-      exact zmod_pow_ne_one (r := 744720) (by push_cast; reduce_mod_char) (by norm_num) (by norm_num)
-    · have h1 := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
-      subst h1
-      rw [show (744721 - 1) / 3 = 248240 from by norm_num]
-      exact zmod_pow_ne_one (r := 631770) (by push_cast; reduce_mod_char) (by norm_num) (by norm_num)
-    · have h1 := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
-      subst h1
-      rw [show (744721 - 1) / 5 = 148944 from by norm_num]
-      exact zmod_pow_ne_one (r := 302156) (by push_cast; reduce_mod_char) (by norm_num) (by norm_num)
-    · have h1 := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
-      subst h1
-      rw [show (744721 - 1) / 29 = 25680 from by norm_num]
-      exact zmod_pow_ne_one (r := 180674) (by push_cast; reduce_mod_char) (by norm_num) (by norm_num)
-    · have h1 := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
-      subst h1
-      rw [show (744721 - 1) / 107 = 6960 from by norm_num]
-      exact zmod_pow_ne_one (r := 397781) (by push_cast; reduce_mod_char) (by norm_num) (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H1.R2.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_744721 : Nat.Prime 744721 := by norm_num
 
 private theorem prime_1489441 : Nat.Prime 1489441 := by
   refine lucas_primality 1489441 (11 : ZMod 1489441) ?_ (fun q hq hd => ?_)

@@ -50,47 +50,31 @@ lemma sigma_bound (n : ℕ) :
 
 /-- For distinct numbers `≥ c + 1` of the parity of `c + 1`:
 `∏ p / (p - 1) ≤ ∏_{j < r} (c + 2j + 1) / (c + 2j)`. -/
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/OeisA17666.conjecture.R1.H1.R1.H2.R1.H1.lean (proof of this lemma)
 lemma odd_prod_bound_from (c : ℕ) (s : Finset ℕ) :
     (∀ p ∈ s, c + 1 ≤ p ∧ p % 2 = (c + 1) % 2) →
     (∏ j ∈ range s.card, (c + 2 * j)) * ∏ p ∈ s, p ≤
       (∏ j ∈ range s.card, (c + 2 * j + 1)) * ∏ p ∈ s, (p - 1) := by
   induction s using Finset.induction_on_max with
-  | empty => intro _; simp
+  | empty => simp
   | insert a s ha ih =>
     intro hs
     have hans : a ∉ s := fun h => lt_irrefl a (ha a h)
-    have hs' : ∀ p ∈ s, c + 1 ≤ p ∧ p % 2 = (c + 1) % 2 :=
-      fun p hp => hs p (Finset.mem_insert_of_mem hp)
-    have ha3 := hs a (Finset.mem_insert_self a s)
-    have ih' := ih hs'
-    have hmap : ∀ x ∈ s, (x - (c + 1)) / 2 ∈ range ((a - (c + 1)) / 2) := by
-      intro x hx
-      have h1 := hs' x hx
-      have h2 := ha x hx
-      rw [Finset.mem_range]
-      omega
-    have hinj : Set.InjOn (fun x : ℕ => (x - (c + 1)) / 2) (s : Set ℕ) := by
-      intro x hx y hy hxy
-      have h1 := hs' x hx
-      have h2 := hs' y hy
-      simp only at hxy
-      omega
+    have hs' := fun p hp => hs p (mem_insert_of_mem hp)
+    have ha3 := hs a (mem_insert_self a s)
     have hcard : s.card ≤ (a - (c + 1)) / 2 := by
-      have h := Finset.card_le_card_of_injOn (fun x : ℕ => (x - (c + 1)) / 2) hmap hinj
-      rwa [Finset.card_range] at h
+      simpa using card_le_card_of_injOn (fun x => (x - (c + 1)) / 2)
+        (t := range ((a - (c + 1)) / 2))
+        (fun x hx => by have := hs' x hx; have := ha x hx; simp; omega)
+        (fun x hx y hy h => by have := hs' x hx; have := hs' y hy; simp at h; omega)
     have hstep : (c + 2 * s.card) * a ≤ (c + 2 * s.card + 1) * (a - 1) := by
       obtain ⟨d, rfl⟩ : ∃ d, a = d + 1 := ⟨a - 1, by omega⟩
       simp only [Nat.add_sub_cancel]
-      have h3 : c + 2 * s.card ≤ d := by omega
+      have : c + 2 * s.card ≤ d := by omega
       nlinarith
-    rw [Finset.card_insert_of_notMem hans, Finset.prod_range_succ, Finset.prod_range_succ,
-      Finset.prod_insert hans, Finset.prod_insert hans]
-    calc (∏ j ∈ range s.card, (c + 2 * j)) * (c + 2 * s.card) * (a * ∏ p ∈ s, p)
-        = ((∏ j ∈ range s.card, (c + 2 * j)) * ∏ p ∈ s, p) * ((c + 2 * s.card) * a) := by ring
-      _ ≤ ((∏ j ∈ range s.card, (c + 2 * j + 1)) * ∏ p ∈ s, (p - 1)) *
-            ((c + 2 * s.card + 1) * (a - 1)) := Nat.mul_le_mul ih' hstep
-      _ = (∏ j ∈ range s.card, (c + 2 * j + 1)) * (c + 2 * s.card + 1) *
-            ((a - 1) * ∏ p ∈ s, (p - 1)) := by ring
+    rw [card_insert_of_notMem hans, prod_range_succ, prod_range_succ,
+      prod_insert hans, prod_insert hans]
+    nlinarith [Nat.mul_le_mul (ih hs') hstep]
 
 /-- An odd perfect number whose least prime factor is at least `c + 1` (odd) has so many distinct
 prime factors `r` that `2 * ∏_{j<r} (c + 2j) ≤ ∏_{j<r} (c + 2j + 1)`. -/

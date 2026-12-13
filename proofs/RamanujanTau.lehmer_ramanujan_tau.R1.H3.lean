@@ -27,51 +27,8 @@ open UpperHalfPlane ModularForm ModularFormClass MatrixGroups EisensteinSeries F
 open PowerSeries PowerSeries.WithPiTopology
 open scoped ArithmeticFunction.sigma Topology
 
-private lemma bernoulli_twelve : bernoulli 12 = -691 / 2730 := by
-  have hspec (n : ℕ) (hn : n ≠ 0) :
-      ∑ k ∈ Finset.range (n + 1),
-        ((k + (n - k)).choose (n - k) : ℚ) / ((n - k : ℕ) + 1) * bernoulli k = 0 := by
-    have h := bernoulli_spec' n
-    rw [if_neg hn, Finset.Nat.sum_antidiagonal_eq_sum_range_succ_mk] at h
-    exact h
-  have h0 : bernoulli 0 = 1 := bernoulli_zero
-  have h1 : bernoulli 1 = -1 / 2 := bernoulli_one
-  have h2 : bernoulli 2 = 1 / 6 := by simp [bernoulli_two]
-  have h3 : bernoulli 3 = 0 := bernoulli_eq_zero_of_odd ⟨1, rfl⟩ (by norm_num)
-  have h5 : bernoulli 5 = 0 := bernoulli_eq_zero_of_odd ⟨2, rfl⟩ (by norm_num)
-  have h7 : bernoulli 7 = 0 := bernoulli_eq_zero_of_odd ⟨3, rfl⟩ (by norm_num)
-  have h9 : bernoulli 9 = 0 := bernoulli_eq_zero_of_odd ⟨4, rfl⟩ (by norm_num)
-  have h11 : bernoulli 11 = 0 := bernoulli_eq_zero_of_odd ⟨5, rfl⟩ (by norm_num)
-  have h4 : bernoulli 4 = -1 / 30 := by
-    have hs := hspec 4 (by norm_num)
-    simp only [Finset.sum_range_succ, Finset.sum_range_zero, h0, h1, h2, h3] at hs
-    norm_num [show Nat.choose 4 2 = 6 by decide] at hs
-    linarith
-  have h6 : bernoulli 6 = 1 / 42 := by
-    have hs := hspec 6 (by norm_num)
-    simp only [Finset.sum_range_succ, Finset.sum_range_zero, h0, h1, h2, h3, h4, h5] at hs
-    norm_num [show Nat.choose 6 4 = 15 by decide, show Nat.choose 6 2 = 15 by decide] at hs
-    linarith
-  have h8 : bernoulli 8 = -1 / 30 := by
-    have hs := hspec 8 (by norm_num)
-    simp only [Finset.sum_range_succ, Finset.sum_range_zero, h0, h1, h2, h3, h4, h5, h6, h7] at hs
-    norm_num [show Nat.choose 8 6 = 28 by decide, show Nat.choose 8 4 = 70 by decide,
-      show Nat.choose 8 2 = 28 by decide] at hs
-    linarith
-  have h10 : bernoulli 10 = 5 / 66 := by
-    have hs := hspec 10 (by norm_num)
-    simp only [Finset.sum_range_succ, Finset.sum_range_zero, h0, h1, h2, h3, h4, h5, h6, h7, h8,
-      h9] at hs
-    norm_num [show Nat.choose 10 8 = 45 by decide, show Nat.choose 10 6 = 210 by decide,
-      show Nat.choose 10 4 = 210 by decide, show Nat.choose 10 2 = 45 by decide] at hs
-    linarith
-  have hs := hspec 12 (by norm_num)
-  simp only [Finset.sum_range_succ, Finset.sum_range_zero, h0, h1, h2, h3, h4, h5, h6, h7, h8,
-    h9, h10, h11] at hs
-  norm_num [show Nat.choose 12 10 = 66 by decide, show Nat.choose 12 8 = 495 by decide,
-    show Nat.choose 12 6 = 924 by decide, show Nat.choose 12 4 = 495 by decide,
-    show Nat.choose 12 2 = 66 by decide] at hs
-  linarith
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/RamanujanTau.lehmer_ramanujan_tau.R1.H4.R1.H2.R1.H2.R2.H1.lean (proof of this lemma)
+private lemma bernoulli_twelve : bernoulli 12 = -691 / 2730 := by decide +kernel
 
 private lemma tendstoLocallyUniformlyOn_const_fun {ι : Type*} {l : Filter ι} {s : Set ℂ}
     (f : ℂ → ℂ) : TendstoLocallyUniformlyOn (fun _ : ι => f) f l s :=

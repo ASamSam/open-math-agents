@@ -6,76 +6,11 @@ open Finset Filter BigOperators
 open scoped Classical
 section McDiarmid
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Green91.green_91.R1.H1.R1.H1.lean (proof of this lemma)
 private lemma cosh_le_exp_half_sq (x : ℝ) :
     (Real.exp x + Real.exp (-x)) / 2 ≤ Real.exp (x ^ 2 / 2) := by
-  suffices hpos : ∀ t : ℝ, 0 ≤ t → (Real.exp t + Real.exp (-t)) / 2 ≤ Real.exp (t ^ 2 / 2) by
-    rcases le_total 0 x with hx | hx
-    · exact hpos x hx
-    · have h := hpos (-x) (by linarith); simp only [neg_neg, neg_sq] at h; linarith
-  intro t ht
-  have hderiv_neg_exp : ∀ s : ℝ, HasDerivAt (fun u : ℝ => Real.exp (-u)) (-Real.exp (-s)) s := by
-    intro s
-    have h := (Real.hasDerivAt_exp (-s)).comp s (hasDerivAt_neg s)
-    simpa [Function.comp_def] using h
-  let h1 : ℝ → ℝ := fun s => s * (Real.exp s + Real.exp (-s)) - (Real.exp s - Real.exp (-s))
-  have hh1_deriv : ∀ s : ℝ, HasDerivAt h1 (s * (Real.exp s - Real.exp (-s))) s := by
-    intro s
-    have d1 := Real.hasDerivAt_exp s
-    have d2 := hderiv_neg_exp s
-    have d3 := (hasDerivAt_id s).mul (d1.add d2)
-    have d4 := d3.sub (d1.sub d2)
-    have hEq : s * (Real.exp s - Real.exp (-s)) =
-        (1 * (Real.exp s + Real.exp (-s)) + s * (Real.exp s + -Real.exp (-s))) -
-        (Real.exp s - -Real.exp (-s)) := by ring
-    rw [hEq]; exact d4
-  have hh1_mono : MonotoneOn h1 (Set.Ici 0) := by
-    refine monotoneOn_of_deriv_nonneg (convex_Ici 0)
-      (fun s _ => (hh1_deriv s).continuousAt.continuousWithinAt)
-      (fun s _ => (hh1_deriv s).differentiableAt.differentiableWithinAt) ?_
-    intro s hs
-    rw [interior_Ici] at hs
-    rw [(hh1_deriv s).deriv]
-    have hexp : Real.exp (-s) ≤ Real.exp s := Real.exp_le_exp.mpr (by linarith [Set.mem_Ioi.mp hs])
-    exact mul_nonneg (Set.mem_Ioi.mp hs).le (by linarith)
-  have hh1_nonneg : ∀ s : ℝ, 0 ≤ s → 0 ≤ h1 s := by
-    intro s hs
-    have h0 : h1 0 = 0 := by simp [h1]
-    rw [← h0]
-    exact hh1_mono (Set.mem_Ici.mpr le_rfl) hs hs
-  let h2 : ℝ → ℝ := fun s => Real.exp (-(s ^ 2 / 2)) * (Real.exp s + Real.exp (-s))
-  have hh2_deriv : ∀ s : ℝ, HasDerivAt h2 (-Real.exp (-(s ^ 2 / 2)) * h1 s) s := by
-    intro s
-    have dsq : HasDerivAt (fun u : ℝ => -(u ^ 2 / 2)) (-s) s := by
-      have h := ((hasDerivAt_pow 2 s).div_const (2 : ℝ)).neg
-      have hEq : -s = -(((2 : ℕ) : ℝ) * s ^ (2 - 1) / 2) := by norm_num
-      rw [hEq]; exact h
-    have de : HasDerivAt (fun u : ℝ => Real.exp (-(u ^ 2 / 2)))
-        (Real.exp (-(s ^ 2 / 2)) * (-s)) s := by
-      simpa [Function.comp_def] using (Real.hasDerivAt_exp (-(s ^ 2 / 2))).comp s dsq
-    have dm := de.mul ((Real.hasDerivAt_exp s).add (hderiv_neg_exp s))
-    have hEq : -Real.exp (-(s ^ 2 / 2)) * h1 s =
-        Real.exp (-(s ^ 2 / 2)) * (-s) * (Real.exp s + Real.exp (-s)) +
-        Real.exp (-(s ^ 2 / 2)) * (Real.exp s + -Real.exp (-s)) := by
-      simp only [h1]; ring
-    rw [hEq]; exact dm
-  have hh2_anti : AntitoneOn h2 (Set.Ici 0) := by
-    refine antitoneOn_of_deriv_nonpos (convex_Ici 0)
-      (fun s _ => (hh2_deriv s).continuousAt.continuousWithinAt)
-      (fun s _ => (hh2_deriv s).differentiableAt.differentiableWithinAt) ?_
-    intro s hs
-    rw [interior_Ici] at hs
-    rw [(hh2_deriv s).deriv]
-    have h1s := hh1_nonneg s (Set.mem_Ioi.mp hs).le
-    have hex : 0 ≤ Real.exp (-(s ^ 2 / 2)) := (Real.exp_pos _).le
-    nlinarith
-  have ht_le : h2 t ≤ h2 0 := hh2_anti (Set.mem_Ici.mpr le_rfl) ht ht
-  have h20 : h2 0 = 2 := by simp [h2]; norm_num
-  rw [h20] at ht_le
-  have hmul : Real.exp (t ^ 2 / 2) * h2 t ≤ Real.exp (t ^ 2 / 2) * 2 :=
-    mul_le_mul_of_nonneg_left ht_le (Real.exp_pos _).le
-  have hcancel : Real.exp (t ^ 2 / 2) * h2 t = Real.exp t + Real.exp (-t) := by
-    simp only [h2, ← mul_assoc, ← Real.exp_add]; simp
-  linarith
+  have h := Real.cosh_le_exp_half_sq x
+  rwa [Real.cosh_eq] at h
 
 private lemma mgf_mcdiarmid_fin :
     ∀ (k : ℕ) (f : (Fin k → Bool) → ℝ) (c : Fin k → ℝ),

@@ -10,33 +10,10 @@ namespace OMA.A000704
 
 open Finset OMA.S_oeis_a000704
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a357567.lean (proof of this lemma)
 private lemma succ_mul_choose (n k : ℕ) :
     (n + 1) * n.choose k = (n + 1).choose (k + 1) * (k + 1) := by
-  induction n generalizing k with
-  | zero =>
-    cases k with
-    | zero => simp
-    | succ k => simp [Nat.choose_eq_zero_of_lt (by omega : 1 < k + 2)]
-  | succ n ih =>
-    cases k with
-    | zero => simp
-    | succ k =>
-      have h1 := ih k
-      have h2 := ih (k + 1)
-      have h3 : (n + 1).choose (k + 1) = n.choose k + n.choose (k + 1) :=
-        Nat.choose_succ_succ n k
-      have h4 : (n + 2).choose (k + 2) = (n + 1).choose (k + 1) + (n + 1).choose (k + 2) :=
-        Nat.choose_succ_succ (n + 1) (k + 1)
-      calc
-        (n + 2) * (n + 1).choose (k + 1)
-            = (n + 1) * (n.choose k + n.choose (k + 1)) + (n + 1).choose (k + 1) := by
-              rw [← h3]; ring
-        _ = (n + 1) * n.choose k + (n + 1) * n.choose (k + 1) + (n + 1).choose (k + 1) := by
-              ring
-        _ = (n + 1).choose (k + 1) * (k + 1) + (n + 1).choose (k + 2) * (k + 2) +
-              (n + 1).choose (k + 1) := by rw [h1, h2]
-        _ = ((n + 1).choose (k + 1) + (n + 1).choose (k + 2)) * (k + 2) := by ring
-        _ = (n + 2).choose (k + 2) * (k + 2) := by rw [← h4]
+  exact Nat.add_one_mul_choose_eq n k
 
 private lemma matchings_zero (n : ℕ) : matchings n 0 = 1 := by
   have df0 : Nat.doubleFactorial 0 = 1 := rfl

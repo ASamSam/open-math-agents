@@ -30,19 +30,13 @@ lemma Z3 (n x : ℕ) : f n x ≤ (9 * (Nat.digits 10 x).length) ^ n := by
   unfold f
   exact Nat.pow_le_pow_left (Z2 x) n
 
-lemma Z4 (x L : ℕ) (h : x < 10 ^ L) : (Nat.digits 10 x).length ≤ L := by
-  rcases Nat.eq_zero_or_pos x with rfl | hx
-  · simp
-  · have h1 := Nat.base_pow_length_digits_le 10 x (by norm_num) (by omega)
-    have h2 : 10 ^ (Nat.digits 10 x).length < 10 ^ (L + 1) := by
-      rw [pow_succ]
-      omega
-    have := (Nat.pow_lt_pow_iff_right (by norm_num : 1 < 10)).mp h2
-    omega
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a178481.lean (proof of this lemma)
+lemma Z4 (x L : ℕ) (h : x < 10 ^ L) : (Nat.digits 10 x).length ≤ L :=
+  (Nat.digits_length_le_iff (by norm_num) x).2 h
 
-lemma Z5 (x L : ℕ) (h : 10 ^ L ≤ x) : L < (Nat.digits 10 x).length := by
-  have h1 := Nat.lt_base_pow_length_digits (b := 10) (m := x) (by norm_num)
-  exact (Nat.pow_lt_pow_iff_right (by norm_num : 1 < 10)).mp (lt_of_le_of_lt h h1)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a178481.lean (proof of this lemma)
+lemma Z5 (x L : ℕ) (h : 10 ^ L ≤ x) : L < (Nat.digits 10 x).length :=
+  (Nat.lt_digits_length_iff (by norm_num) x).2 h
 
 lemma Z6 (n k : ℕ) : ∃ B : ℕ, k ≤ B ∧ ∀ x ≤ B, f n x ≤ B := by
   obtain ⟨L0, hL0⟩ := Z1 n

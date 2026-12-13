@@ -225,62 +225,26 @@ private theorem certificate601 : Nat.Prime 601 := by
 private theorem certificate751 : Nat.Prime 751 := by
   decide
 
-private theorem certificate2251 : Nat.Prime 2251 := by
-  apply cert_prime 2251 7 [(2, 1), (3, 2), (5, 3)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate5]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem certificate2251 : Nat.Prime 2251 := by norm_num
 
 private theorem certificate7 : Nat.Prime 7 := by
   decide
 
-private theorem certificate2521 : Nat.Prime 2521 := by
-  apply cert_prime 2521 17 [(2, 3), (3, 2), (5, 1), (7, 1)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate5, certificate7]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem certificate2521 : Nat.Prime 2521 := by norm_num
 
-private theorem certificate3001 : Nat.Prime 3001 := by
-  apply cert_prime 3001 14 [(2, 3), (3, 1), (5, 3)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate5]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem certificate3001 : Nat.Prime 3001 := by norm_num
 
-private theorem certificate9001 : Nat.Prime 9001 := by
-  apply cert_prime 9001 7 [(2, 3), (3, 2), (5, 3)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate5]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem certificate9001 : Nat.Prime 9001 := by norm_num
 
-private theorem certificate12301 : Nat.Prime 12301 := by
-  apply cert_prime 12301 2 [(2, 2), (3, 1), (5, 2), (41, 1)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate5, certificate41]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem certificate12301 : Nat.Prime 12301 := by norm_num
 
-private theorem certificate18451 : Nat.Prime 18451 := by
-  apply cert_prime 18451 3 [(2, 1), (3, 2), (5, 2), (41, 1)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate5, certificate41]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem certificate18451 : Nat.Prime 18451 := by norm_num
 
 private theorem certificate113 : Nat.Prime 113 := by
   decide
@@ -333,14 +297,8 @@ private theorem certificate127 : Nat.Prime 127 := by
 private theorem certificate37 : Nat.Prime 37 := by
   decide
 
-private theorem certificate10657 : Nat.Prime 10657 := by
-  apply cert_prime 10657 7 [(2, 5), (3, 2), (37, 1)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate37]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem certificate10657 : Nat.Prime 10657 := by norm_num
 
 private theorem certificate1353439001 : Nat.Prime 1353439001 := by
   apply cert_prime 1353439001 7 [(2, 3), (5, 3), (127, 1), (10657, 1)]
@@ -399,14 +357,8 @@ private theorem certificate329233146001 : Nat.Prime 329233146001 := by
   · decide
   · decide
 
-private theorem certificate1153 : Nat.Prime 1153 := by
-  apply cert_prime 1153 5 [(2, 7), (3, 2)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem certificate1153 : Nat.Prime 1153 := by norm_num
 
 private theorem certificate25367 : Nat.Prime 25367 := by
   apply cert_prime 25367 5 [(2, 1), (11, 1), (1153, 1)]
@@ -420,14 +372,8 @@ private theorem certificate25367 : Nat.Prime 25367 := by
 private theorem certificate673 : Nat.Prime 673 := by
   decide
 
-private theorem certificate2693 : Nat.Prime 2693 := by
-  apply cert_prime 2693 2 [(2, 2), (673, 1)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate673]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem certificate2693 : Nat.Prime 2693 := by norm_num
 
 private theorem certificate53861 : Nat.Prime 53861 := by
   apply cert_prime 53861 2 [(2, 2), (5, 1), (2693, 1)]
@@ -456,14 +402,8 @@ private theorem certificate43 : Nat.Prime 43 := by
 private theorem certificate349 : Nat.Prime 349 := by
   decide
 
-private theorem certificate8377 : Nat.Prime 8377 := by
-  apply cert_prime 8377 5 [(2, 3), (3, 1), (349, 1)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate349]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem certificate8377 : Nat.Prime 8377 := by norm_num
 
 private theorem certificate50263 : Nat.Prime 50263 := by
   apply cert_prime 50263 3 [(2, 1), (3, 1), (8377, 1)]
@@ -495,14 +435,8 @@ private theorem certificate41510105455501 : Nat.Prime 41510105455501 := by
 private theorem certificate109 : Nat.Prime 109 := by
   decide
 
-private theorem certificate1091 : Nat.Prime 1091 := by
-  apply cert_prime 1091 2 [(2, 1), (5, 1), (109, 1)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate5, certificate109]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H1.R2.H2.R1.H1.lean (proof of this lemma)
+private theorem certificate1091 : Nat.Prime 1091 := by norm_num
 
 private theorem certificate149 : Nat.Prime 149 := by
   decide
@@ -543,14 +477,8 @@ private theorem certificate859 : Nat.Prime 859 := by
 private theorem certificate587 : Nat.Prime 587 := by
   decide
 
-private theorem certificate6883 : Nat.Prime 6883 := by
-  apply cert_prime 6883 2 [(2, 1), (3, 1), (31, 1), (37, 1)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate31, certificate37]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem certificate6883 : Nat.Prime 6883 := by norm_num
 
 private theorem certificate363628891 : Nat.Prime 363628891 := by
   apply cert_prime 363628891 2 [(2, 1), (3, 2), (5, 1), (587, 1), (6883, 1)]
@@ -582,14 +510,8 @@ private theorem certificate29 : Nat.Prime 29 := by
 private theorem certificate163 : Nat.Prime 163 := by
   decide
 
-private theorem certificate9781 : Nat.Prime 9781 := by
-  apply cert_prime 9781 6 [(2, 2), (3, 1), (5, 1), (163, 1)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate5, certificate163]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem certificate9781 : Nat.Prime 9781 := by norm_num
 
 private theorem certificate297831451 : Nat.Prime 297831451 := by
   apply cert_prime 297831451 3 [(2, 1), (3, 1), (5, 2), (7, 1), (29, 1), (9781, 1)]
@@ -633,14 +555,8 @@ private theorem certificate17 : Nat.Prime 17 := by
 private theorem certificate71 : Nat.Prime 71 := by
   decide
 
-private theorem certificate1279 : Nat.Prime 1279 := by
-  apply cert_prime 1279 3 [(2, 1), (3, 2), (71, 1)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate71]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a180493.lean (proof of this lemma)
+private theorem certificate1279 : Nat.Prime 1279 := by norm_num
 
 private theorem certificate43487 : Nat.Prime 43487 := by
   apply cert_prime 43487 5 [(2, 1), (17, 1), (1279, 1)]
@@ -663,14 +579,8 @@ private theorem certificate12421267 : Nat.Prime 12421267 := by
   · decide
   · decide
 
-private theorem certificate2617 : Nat.Prime 2617 := by
-  apply cert_prime 2617 5 [(2, 3), (3, 1), (109, 1)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate109]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem certificate2617 : Nat.Prime 2617 := by norm_num
 
 private theorem certificate78511 : Nat.Prime 78511 := by
   apply cert_prime 78511 3 [(2, 1), (3, 1), (5, 1), (2617, 1)]
@@ -717,14 +627,8 @@ private theorem certificate792081397330050024751 : Nat.Prime 7920813973300500247
 private theorem certificate967 : Nat.Prime 967 := by
   decide
 
-private theorem certificate3433 : Nat.Prime 3433 := by
-  apply cert_prime 3433 5 [(2, 3), (3, 1), (11, 1), (13, 1)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate11, certificate13]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem certificate3433 : Nat.Prime 3433 := by norm_num
 
 private theorem certificate150582090961 : Nat.Prime 150582090961 := by
   apply cert_prime 150582090961 43 [(2, 4), (3, 4), (5, 1), (7, 1), (967, 1), (3433, 1)]
@@ -810,14 +714,8 @@ private theorem certificate170423012299 : Nat.Prime 170423012299 := by
 private theorem certificate107 : Nat.Prime 107 := by
   decide
 
-private theorem certificate1051 : Nat.Prime 1051 := by
-  apply cert_prime 1051 7 [(2, 1), (3, 1), (5, 2), (7, 1)]
-  · decide
-  · decide
-  · simp only [List.forall_mem_cons, List.not_mem_nil, false_implies, forall_const,
-      true_and, certificate2, certificate3, certificate5, certificate7]
-  · decide
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/540b56d263879f0d36e4b47139ab5560847580f3/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem certificate1051 : Nat.Prime 1051 := by norm_num
 
 private theorem certificate409 : Nat.Prime 409 := by
   decide
