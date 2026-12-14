@@ -52,55 +52,68 @@ theorem prime_of_cert (p a : ℕ) (L : List ℕ) :
     exact hall q hx (by simpa only [Nat.mod_eq_of_lt (power_lt _), Nat.mod_eq_of_lt hp] using hmod)
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in
-private theorem c1 : Nat.Prime 12437 := prime_of_cert _ 2 [2, 2, 3109] (by decide +kernel) (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem c1 : Nat.Prime 12437 := by norm_num
 
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in
-private theorem c2 : Nat.Prime 14303 := prime_of_cert _ 5 [2, 7151] (by decide +kernel) (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem c2 : Nat.Prime 14303 := by norm_num
 
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in
-private theorem c3 : Nat.Prime 15809 := prime_of_cert _ 3 [2, 2, 2, 2, 2, 2, 13, 19] (by decide +kernel) (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem c3 : Nat.Prime 15809 := by norm_num
 
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in
-private theorem c4 : Nat.Prime 19267 := prime_of_cert _ 3 [2, 3, 13, 13, 19] (by decide +kernel) (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem c4 : Nat.Prime 19267 := by norm_num
 
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in
-private theorem c5 : Nat.Prime 21397 := prime_of_cert _ 2 [2, 2, 3, 1783] (by decide +kernel) (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem c5 : Nat.Prime 21397 := by norm_num
 
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in
-private theorem c6 : Nat.Prime 28607 := prime_of_cert _ 5 [2, 14303] (by decide +kernel) (by simp [c2] <;> norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem c6 : Nat.Prime 28607 := by norm_num
 
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in
-private theorem c7 : Nat.Prime 77069 := prime_of_cert _ 2 [2, 2, 19267] (by decide +kernel) (by simp [c4] <;> norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem c7 : Nat.Prime 77069 := by norm_num
 
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in
-private theorem c8 : Nat.Prime 85819 := prime_of_cert _ 2 [2, 3, 14303] (by decide +kernel) (by simp [c2] <;> norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem c8 : Nat.Prime 85819 := by norm_num
 
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in
-private theorem c9 : Nat.Prime 214457 := prime_of_cert _ 6 [2, 2, 2, 11, 2437] (by decide +kernel) (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem c9 : Nat.Prime 214457 := by norm_num
 
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in
-private theorem c10 : Nat.Prime 647617 := prime_of_cert _ 15 [2, 2, 2, 2, 2, 2, 3, 3373] (by decide +kernel) (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem c10 : Nat.Prime 647617 := by norm_num
 
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in
-private theorem c11 : Nat.Prime 2054113 := prime_of_cert _ 5 [2, 2, 2, 2, 2, 3, 21397] (by decide +kernel) (by simp [c5] <;> norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem c11 : Nat.Prime 2054113 := by norm_num
 
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in
-private theorem c12 : Nat.Prime 2371351 := prime_of_cert _ 3 [2, 3, 5, 5, 15809] (by decide +kernel) (by simp [c3] <;> norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem c12 : Nat.Prime 2371351 := by norm_num
 
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in
-private theorem c13 : Nat.Prime 2690041 := prime_of_cert _ 11 [2, 2, 2, 3, 5, 29, 773] (by decide +kernel) (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem c13 : Nat.Prime 2690041 := by norm_num
 
 set_option maxRecDepth 32000 in
 set_option maxHeartbeats 4000000 in

@@ -147,82 +147,46 @@ theorem a019565_eq_of_lt {m : ℕ} (hm : m < 2 ^ 20) :
     omega
 
 
-theorem nth_prime_0 : Nat.nth Nat.Prime 0 = 2 := by
-  have h : Nat.count Nat.Prime 2 = 0 := by
-    rw [Nat.count_eq_card_filter_range]
-    decide
-  rw [← h]
-  exact Nat.nth_count (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a366032.lean (proof of this lemma)
+theorem nth_prime_0 : Nat.nth Nat.Prime 0 = 2 := Nat.nth_prime_zero_eq_two
 
-theorem nth_prime_1 : Nat.nth Nat.Prime 1 = 3 := by
-  have h : Nat.count Nat.Prime 3 = 1 := by
-    rw [Nat.count_eq_card_filter_range]
-    decide
-  rw [← h]
-  exact Nat.nth_count (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a328040.R1.H1.lean (proof of this lemma)
+theorem nth_prime_1 : Nat.nth Nat.Prime 1 = 3 := Nat.nth_prime_one_eq_three
 
-theorem nth_prime_2 : Nat.nth Nat.Prime 2 = 5 := by
-  have h : Nat.count Nat.Prime 5 = 2 := by
-    rw [Nat.count_eq_card_filter_range]
-    decide
-  rw [← h]
-  exact Nat.nth_count (by norm_num)
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a366032.lean (proof of this lemma)
+theorem nth_prime_2 : Nat.nth Nat.Prime 2 = 5 := Nat.nth_prime_two_eq_five
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a103513.R1.H1.lean (proof of this lemma)
 theorem nth_prime_3 : Nat.nth Nat.Prime 3 = 7 := by
-  have h : Nat.count Nat.Prime 7 = 3 := by
-    rw [Nat.count_eq_card_filter_range]
-    decide
-  rw [← h]
-  exact Nat.nth_count (by norm_num)
+  rw [show (3 : ℕ) = Nat.count Nat.Prime 7 by decide, Nat.nth_count (by decide)]
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a103513.R1.H1.lean (proof of this lemma)
 theorem nth_prime_4 : Nat.nth Nat.Prime 4 = 11 := by
-  have h : Nat.count Nat.Prime 11 = 4 := by
-    rw [Nat.count_eq_card_filter_range]
-    decide
-  rw [← h]
-  exact Nat.nth_count (by norm_num)
+  rw [show (4 : ℕ) = Nat.count Nat.Prime 11 by decide, Nat.nth_count (by decide)]
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a103513.R1.H1.lean (proof of this lemma)
 theorem nth_prime_5 : Nat.nth Nat.Prime 5 = 13 := by
-  have h : Nat.count Nat.Prime 13 = 5 := by
-    rw [Nat.count_eq_card_filter_range]
-    decide
-  rw [← h]
-  exact Nat.nth_count (by norm_num)
+  rw [show (5 : ℕ) = Nat.count Nat.Prime 13 by decide, Nat.nth_count (by decide)]
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a103513.R1.H1.lean (proof of this lemma)
 theorem nth_prime_6 : Nat.nth Nat.Prime 6 = 17 := by
-  have h : Nat.count Nat.Prime 17 = 6 := by
-    rw [Nat.count_eq_card_filter_range]
-    decide
-  rw [← h]
-  exact Nat.nth_count (by norm_num)
+  rw [show (6 : ℕ) = Nat.count Nat.Prime 17 by decide, Nat.nth_count (by decide)]
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a103513.R1.H1.lean (proof of this lemma)
 theorem nth_prime_7 : Nat.nth Nat.Prime 7 = 19 := by
-  have h : Nat.count Nat.Prime 19 = 7 := by
-    rw [Nat.count_eq_card_filter_range]
-    decide
-  rw [← h]
-  exact Nat.nth_count (by norm_num)
+  rw [show (7 : ℕ) = Nat.count Nat.Prime 19 by decide, Nat.nth_count (by decide)]
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a103513.R1.H1.lean (proof of this lemma)
 theorem nth_prime_8 : Nat.nth Nat.Prime 8 = 23 := by
-  have h : Nat.count Nat.Prime 23 = 8 := by
-    rw [Nat.count_eq_card_filter_range]
-    decide
-  rw [← h]
-  exact Nat.nth_count (by norm_num)
+  rw [show (8 : ℕ) = Nat.count Nat.Prime 23 by decide, Nat.nth_count (by decide)]
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a103513.R1.H1.lean (proof of this lemma)
 theorem nth_prime_9 : Nat.nth Nat.Prime 9 = 29 := by
-  have h : Nat.count Nat.Prime 29 = 9 := by
-    rw [Nat.count_eq_card_filter_range]
-    decide
-  rw [← h]
-  exact Nat.nth_count (by norm_num)
+  rw [show (9 : ℕ) = Nat.count Nat.Prime 29 by decide, Nat.nth_count (by decide)]
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a103513.R1.H1.lean (proof of this lemma)
 theorem nth_prime_10 : Nat.nth Nat.Prime 10 = 31 := by
-  have h : Nat.count Nat.Prime 31 = 10 := by
-    rw [Nat.count_eq_card_filter_range]
-    decide
-  rw [← h]
-  exact Nat.nth_count (by norm_num)
+  rw [show (10 : ℕ) = Nat.count Nat.Prime 31 by decide, Nat.nth_count (by decide)]
 
 theorem nth_prime_11 : Nat.nth Nat.Prime 11 = 37 := by
   have h : Nat.count Nat.Prime 37 = 11 := by
@@ -297,15 +261,8 @@ theorem a_k_1 : a019565 0 = 1 := by
     show (Finset.range 20).filter (fun i => 0 / 2 ^ i % 2 = 1) = ∅ from by decide]
   norm_num
 
-theorem prime_1 : Nat.Prime 3 := by
-  apply prime_of_powmod (S := 3) (g := 2) (by norm_num) (by norm_num) (by decide) (by decide)
-  intro p hp hd
-  have hfact : 3 - 1 = 2 := by norm_num
-  rw [hfact] at hd
-  have hd' : p ∣ 2 := hd
-  rcases (Nat.dvd_prime (by norm_num : Nat.Prime 2)).mp hd' with rfl | rfl
-  · norm_num at hp
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/arxiv-2609.01367.lean (proof of this lemma)
+theorem prime_1 : Nat.Prime 3 := by decide
 
 theorem a_comp_2 : a019565 2 = 3 := by
   rw [a019565_eq_of_lt (by norm_num),
@@ -317,15 +274,8 @@ theorem a_k_2 : a019565 1 = 2 := by
     show (Finset.range 20).filter (fun i => 1 / 2 ^ i % 2 = 1) = {0} from by decide]
   norm_num [nth_prime_0]
 
-theorem prime_2 : Nat.Prime 5 := by
-  apply prime_of_powmod (S := 5) (g := 2) (by norm_num) (by norm_num) (by decide) (by decide)
-  intro p hp hd
-  have hfact : 5 - 1 = 2 ^ 2 := by norm_num
-  rw [hfact] at hd
-  have hd' : p ∣ 2 := hp.dvd_of_dvd_pow hd
-  rcases (Nat.dvd_prime (by norm_num : Nat.Prime 2)).mp hd' with rfl | rfl
-  · norm_num at hp
-  · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos64.erdos_64.R1.H1.R1.H1.R1.H2.R3.H1.R2.H1.R1.H1.lean (proof of this lemma)
+theorem prime_2 : Nat.Prime 5 := by decide
 
 theorem a_comp_3 : a019565 4 = 5 := by
   rw [a019565_eq_of_lt (by norm_num),
@@ -337,22 +287,9 @@ theorem a_k_3 : a019565 3 = 6 := by
     show (Finset.range 20).filter (fun i => 3 / 2 ^ i % 2 = 1) = {0, 1} from by decide]
   norm_num [nth_prime_0, nth_prime_1]
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
 theorem prime_3 : Nat.Prime 11 := by
-  apply prime_of_powmod (S := 11) (g := 2) (by norm_num) (by norm_num) (by decide) (by decide)
-  intro p hp hd
-  have hfact : 11 - 1 = 2 * 5 := by norm_num
-  rw [hfact] at hd
-  rcases (hp.dvd_mul).mp hd with hd | hd
-  ·
-    have hd' : p ∣ 2 := hd
-    rcases (Nat.dvd_prime (by norm_num : Nat.Prime 2)).mp hd' with rfl | rfl
-    · norm_num at hp
-    · decide
-  ·
-    have hd' : p ∣ 5 := hd
-    rcases (Nat.dvd_prime (by norm_num : Nat.Prime 5)).mp hd' with rfl | rfl
-    · norm_num at hp
-    · decide
+  decide
 
 theorem a_comp_4 : a019565 9 = 14 := by
   rw [a019565_eq_of_lt (by norm_num),
@@ -364,22 +301,9 @@ theorem a_k_4 : a019565 6 = 15 := by
     show (Finset.range 20).filter (fun i => 6 / 2 ^ i % 2 = 1) = {1, 2} from by decide]
   norm_num [nth_prime_1, nth_prime_2]
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
 theorem prime_4 : Nat.Prime 29 := by
-  apply prime_of_powmod (S := 29) (g := 2) (by norm_num) (by norm_num) (by decide) (by decide)
-  intro p hp hd
-  have hfact : 29 - 1 = 2 ^ 2 * 7 := by norm_num
-  rw [hfact] at hd
-  rcases (hp.dvd_mul).mp hd with hd | hd
-  ·
-    have hd' : p ∣ 2 := hp.dvd_of_dvd_pow hd
-    rcases (Nat.dvd_prime (by norm_num : Nat.Prime 2)).mp hd' with rfl | rfl
-    · norm_num at hp
-    · decide
-  ·
-    have hd' : p ∣ 7 := hd
-    rcases (Nat.dvd_prime (by norm_num : Nat.Prime 7)).mp hd' with rfl | rfl
-    · norm_num at hp
-    · decide
+  decide
 
 theorem a_comp_5 : a019565 20 = 55 := by
   rw [a019565_eq_of_lt (by norm_num),
@@ -391,22 +315,9 @@ theorem a_k_5 : a019565 11 = 42 := by
     show (Finset.range 20).filter (fun i => 11 / 2 ^ i % 2 = 1) = {0, 1, 3} from by decide]
   norm_num [nth_prime_0, nth_prime_1, nth_prime_3]
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
 theorem prime_5 : Nat.Prime 97 := by
-  apply prime_of_powmod (S := 97) (g := 5) (by norm_num) (by norm_num) (by decide) (by decide)
-  intro p hp hd
-  have hfact : 97 - 1 = 2 ^ 5 * 3 := by norm_num
-  rw [hfact] at hd
-  rcases (hp.dvd_mul).mp hd with hd | hd
-  ·
-    have hd' : p ∣ 2 := hp.dvd_of_dvd_pow hd
-    rcases (Nat.dvd_prime (by norm_num : Nat.Prime 2)).mp hd' with rfl | rfl
-    · norm_num at hp
-    · decide
-  ·
-    have hd' : p ∣ 3 := hd
-    rcases (Nat.dvd_prime (by norm_num : Nat.Prime 3)).mp hd' with rfl | rfl
-    · norm_num at hp
-    · decide
+  decide
 
 theorem a_comp_6 : a019565 41 = 182 := by
   rw [a019565_eq_of_lt (by norm_num),
@@ -418,22 +329,8 @@ theorem a_k_6 : a019565 22 = 165 := by
     show (Finset.range 20).filter (fun i => 22 / 2 ^ i % 2 = 1) = {1, 2, 4} from by decide]
   norm_num [nth_prime_1, nth_prime_2, nth_prime_4]
 
-theorem prime_6 : Nat.Prime 347 := by
-  apply prime_of_powmod (S := 347) (g := 2) (by norm_num) (by norm_num) (by decide) (by decide)
-  intro p hp hd
-  have hfact : 347 - 1 = 2 * 173 := by norm_num
-  rw [hfact] at hd
-  rcases (hp.dvd_mul).mp hd with hd | hd
-  ·
-    have hd' : p ∣ 2 := hd
-    rcases (Nat.dvd_prime (by norm_num : Nat.Prime 2)).mp hd' with rfl | rfl
-    · norm_num at hp
-    · decide
-  ·
-    have hd' : p ∣ 173 := hd
-    rcases (Nat.dvd_prime (by norm_num : Nat.Prime 173)).mp hd' with rfl | rfl
-    · norm_num at hp
-    · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem prime_6 : Nat.Prime 347 := by norm_num
 
 theorem a_comp_7 : a019565 75 = 714 := by
   rw [a019565_eq_of_lt (by norm_num),
@@ -445,36 +342,8 @@ theorem a_k_7 : a019565 52 = 715 := by
     show (Finset.range 20).filter (fun i => 52 / 2 ^ i % 2 = 1) = {2, 4, 5} from by decide]
   norm_num [nth_prime_2, nth_prime_4, nth_prime_5]
 
-theorem prime_7 : Nat.Prime 1429 := by
-  apply prime_of_powmod (S := 1429) (g := 6) (by norm_num) (by norm_num) (by decide) (by decide)
-  intro p hp hd
-  have hfact : 1429 - 1 = 2 ^ 2 * 3 * 7 * 17 := by norm_num
-  rw [hfact] at hd
-  rcases (hp.dvd_mul).mp hd with hd | hd
-  ·
-    rcases (hp.dvd_mul).mp hd with hd | hd
-    ·
-      rcases (hp.dvd_mul).mp hd with hd | hd
-      ·
-        have hd' : p ∣ 2 := hp.dvd_of_dvd_pow hd
-        rcases (Nat.dvd_prime (by norm_num : Nat.Prime 2)).mp hd' with rfl | rfl
-        · norm_num at hp
-        · decide
-      ·
-        have hd' : p ∣ 3 := hd
-        rcases (Nat.dvd_prime (by norm_num : Nat.Prime 3)).mp hd' with rfl | rfl
-        · norm_num at hp
-        · decide
-    ·
-      have hd' : p ∣ 7 := hd
-      rcases (Nat.dvd_prime (by norm_num : Nat.Prime 7)).mp hd' with rfl | rfl
-      · norm_num at hp
-      · decide
-  ·
-    have hd' : p ∣ 17 := hd
-    rcases (Nat.dvd_prime (by norm_num : Nat.Prime 17)).mp hd' with rfl | rfl
-    · norm_num at hp
-    · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+theorem prime_7 : Nat.Prime 1429 := by norm_num
 
 theorem a_comp_8 : a019565 150 = 3135 := by
   rw [a019565_eq_of_lt (by norm_num),
@@ -486,29 +355,8 @@ theorem a_k_8 : a019565 105 = 3094 := by
     show (Finset.range 20).filter (fun i => 105 / 2 ^ i % 2 = 1) = {0, 3, 5, 6} from by decide]
   norm_num [nth_prime_0, nth_prime_3, nth_prime_5, nth_prime_6]
 
-theorem prime_8 : Nat.Prime 6229 := by
-  apply prime_of_powmod (S := 6229) (g := 2) (by norm_num) (by norm_num) (by decide) (by decide)
-  intro p hp hd
-  have hfact : 6229 - 1 = 2 ^ 2 * 3 ^ 2 * 173 := by norm_num
-  rw [hfact] at hd
-  rcases (hp.dvd_mul).mp hd with hd | hd
-  ·
-    rcases (hp.dvd_mul).mp hd with hd | hd
-    ·
-      have hd' : p ∣ 2 := hp.dvd_of_dvd_pow hd
-      rcases (Nat.dvd_prime (by norm_num : Nat.Prime 2)).mp hd' with rfl | rfl
-      · norm_num at hp
-      · decide
-    ·
-      have hd' : p ∣ 3 := hp.dvd_of_dvd_pow hd
-      rcases (Nat.dvd_prime (by norm_num : Nat.Prime 3)).mp hd' with rfl | rfl
-      · norm_num at hp
-      · decide
-  ·
-    have hd' : p ∣ 173 := hd
-    rcases (Nat.dvd_prime (by norm_num : Nat.Prime 173)).mp hd' with rfl | rfl
-    · norm_num at hp
-    · decide
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+theorem prime_8 : Nat.Prime 6229 := by norm_num
 
 theorem a_comp_9 : a019565 449 = 14858 := by
   rw [a019565_eq_of_lt (by norm_num),

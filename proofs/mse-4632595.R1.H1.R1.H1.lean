@@ -35,538 +35,562 @@ private theorem lucasFromFactors (n base : ℕ) (factors : List (ℕ × ℕ))
   exact (hcheck f hf).2
 
 set_option maxRecDepth 4096 in
-private theorem prime_2 : Nat.Prime 2 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_2 : Nat.Prime 2 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_3 : Nat.Prime 3 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/arxiv-2609.01367.lean (proof of this lemma)
+private theorem prime_3 : Nat.Prime 3 := by decide
 set_option maxRecDepth 4096 in
-private theorem prime_5 : Nat.Prime 5 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos64.erdos_64.R1.H1.R1.H1.R1.H2.R3.H1.R2.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_5 : Nat.Prime 5 := by decide
 set_option maxRecDepth 4096 in
-private theorem prime_7 : Nat.Prime 7 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a068206.lean (proof of this lemma)
+private theorem prime_7 : Nat.Prime 7 := by decide
 set_option maxRecDepth 4096 in
-private theorem prime_11 : Nat.Prime 11 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_11 : Nat.Prime 11 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_13 : Nat.Prime 13 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_13 : Nat.Prime 13 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_17 : Nat.Prime 17 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_17 : Nat.Prime 17 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_19 : Nat.Prime 19 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_19 : Nat.Prime 19 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_23 : Nat.Prime 23 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_23 : Nat.Prime 23 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_29 : Nat.Prime 29 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_29 : Nat.Prime 29 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_31 : Nat.Prime 31 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a289740.lean (proof of this lemma)
+private theorem prime_31 : Nat.Prime 31 := by decide
 set_option maxRecDepth 4096 in
-private theorem prime_37 : Nat.Prime 37 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/mo-264072.lean (proof of this lemma)
+private theorem prime_37 : Nat.Prime 37 := by decide
 set_option maxRecDepth 4096 in
-private theorem prime_41 : Nat.Prime 41 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_41 : Nat.Prime 41 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_43 : Nat.Prime 43 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_43 : Nat.Prime 43 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_47 : Nat.Prime 47 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_47 : Nat.Prime 47 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_53 : Nat.Prime 53 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_53 : Nat.Prime 53 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_59 : Nat.Prime 59 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_59 : Nat.Prime 59 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_61 : Nat.Prime 61 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_61 : Nat.Prime 61 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_67 : Nat.Prime 67 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_67 : Nat.Prime 67 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_71 : Nat.Prime 71 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_71 : Nat.Prime 71 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_79 : Nat.Prime 79 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_79 : Nat.Prime 79 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_83 : Nat.Prime 83 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_83 : Nat.Prime 83 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_89 : Nat.Prime 89 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_89 : Nat.Prime 89 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_97 : Nat.Prime 97 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_97 : Nat.Prime 97 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_103 : Nat.Prime 103 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_103 : Nat.Prime 103 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_107 : Nat.Prime 107 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_107 : Nat.Prime 107 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_109 : Nat.Prime 109 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_109 : Nat.Prime 109 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_113 : Nat.Prime 113 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_113 : Nat.Prime 113 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_127 : Nat.Prime 127 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_127 : Nat.Prime 127 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_137 : Nat.Prime 137 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_137 : Nat.Prime 137 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_139 : Nat.Prime 139 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_139 : Nat.Prime 139 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_151 : Nat.Prime 151 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a114784.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_151 : Nat.Prime 151 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_157 : Nat.Prime 157 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_157 : Nat.Prime 157 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_163 : Nat.Prime 163 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_163 : Nat.Prime 163 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_173 : Nat.Prime 173 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_173 : Nat.Prime 173 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_179 : Nat.Prime 179 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_179 : Nat.Prime 179 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_181 : Nat.Prime 181 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_181 : Nat.Prime 181 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_191 : Nat.Prime 191 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_191 : Nat.Prime 191 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_193 : Nat.Prime 193 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_193 : Nat.Prime 193 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_197 : Nat.Prime 197 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_197 : Nat.Prime 197 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_199 : Nat.Prime 199 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_199 : Nat.Prime 199 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_223 : Nat.Prime 223 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_223 : Nat.Prime 223 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_233 : Nat.Prime 233 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_233 : Nat.Prime 233 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_239 : Nat.Prime 239 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H3.R1.H1.R2.H2.R2.H2.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_239 : Nat.Prime 239 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_251 : Nat.Prime 251 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_251 : Nat.Prime 251 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_263 : Nat.Prime 263 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_263 : Nat.Prime 263 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_269 : Nat.Prime 269 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_269 : Nat.Prime 269 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_271 : Nat.Prime 271 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_271 : Nat.Prime 271 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_283 : Nat.Prime 283 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_283 : Nat.Prime 283 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_293 : Nat.Prime 293 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_293 : Nat.Prime 293 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_307 : Nat.Prime 307 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_307 : Nat.Prime 307 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_311 : Nat.Prime 311 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_311 : Nat.Prime 311 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_313 : Nat.Prime 313 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_313 : Nat.Prime 313 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_347 : Nat.Prime 347 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_347 : Nat.Prime 347 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_349 : Nat.Prime 349 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_349 : Nat.Prime 349 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_353 : Nat.Prime 353 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_353 : Nat.Prime 353 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_383 : Nat.Prime 383 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_383 : Nat.Prime 383 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_433 : Nat.Prime 433 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R3.H2.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem prime_433 : Nat.Prime 433 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_449 : Nat.Prime 449 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_449 : Nat.Prime 449 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_463 : Nat.Prime 463 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_463 : Nat.Prime 463 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_491 : Nat.Prime 491 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_491 : Nat.Prime 491 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_503 : Nat.Prime 503 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_503 : Nat.Prime 503 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_509 : Nat.Prime 509 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H3.R1.H1.R2.H2.R2.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_509 : Nat.Prime 509 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_523 : Nat.Prime 523 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_523 : Nat.Prime 523 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_541 : Nat.Prime 541 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_541 : Nat.Prime 541 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_547 : Nat.Prime 547 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H1.R2.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_547 : Nat.Prime 547 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_563 : Nat.Prime 563 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_563 : Nat.Prime 563 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_569 : Nat.Prime 569 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_569 : Nat.Prime 569 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_577 : Nat.Prime 577 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_577 : Nat.Prime 577 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_593 : Nat.Prime 593 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_593 : Nat.Prime 593 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_607 : Nat.Prime 607 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_607 : Nat.Prime 607 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_661 : Nat.Prime 661 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_661 : Nat.Prime 661 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_683 : Nat.Prime 683 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_683 : Nat.Prime 683 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_701 : Nat.Prime 701 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_701 : Nat.Prime 701 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_719 : Nat.Prime 719 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_719 : Nat.Prime 719 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_727 : Nat.Prime 727 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_727 : Nat.Prime 727 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_743 : Nat.Prime 743 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_743 : Nat.Prime 743 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_751 : Nat.Prime 751 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a375089.lean (proof of this lemma)
+private theorem prime_751 : Nat.Prime 751 := by
+  decide
 set_option maxRecDepth 4096 in
-private theorem prime_769 : Nat.Prime 769 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_769 : Nat.Prime 769 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_839 : Nat.Prime 839 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_839 : Nat.Prime 839 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_853 : Nat.Prime 853 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H1.R2.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_853 : Nat.Prime 853 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_857 : Nat.Prime 857 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_857 : Nat.Prime 857 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_919 : Nat.Prime 919 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_919 : Nat.Prime 919 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_937 : Nat.Prime 937 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_937 : Nat.Prime 937 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_971 : Nat.Prime 971 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H2.R3.H3.R2.H1.lean (proof of this lemma)
+private theorem prime_971 : Nat.Prime 971 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1021 : Nat.Prime 1021 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_1021 : Nat.Prime 1021 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1031 : Nat.Prime 1031 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1031 : Nat.Prime 1031 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1051 : Nat.Prime 1051 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1051 : Nat.Prime 1051 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1087 : Nat.Prime 1087 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1087 : Nat.Prime 1087 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1093 : Nat.Prime 1093 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H3.R1.H1.R2.H2.R2.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_1093 : Nat.Prime 1093 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1103 : Nat.Prime 1103 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1103 : Nat.Prime 1103 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1163 : Nat.Prime 1163 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1163 : Nat.Prime 1163 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1181 : Nat.Prime 1181 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a114786.R1.H1.lean (proof of this lemma)
+private theorem prime_1181 : Nat.Prime 1181 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1237 : Nat.Prime 1237 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H3.R1.H1.R2.H2.R2.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_1237 : Nat.Prime 1237 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1279 : Nat.Prime 1279 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a180493.R1.H2.lean (proof of this lemma)
+private theorem prime_1279 : Nat.Prime 1279 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1301 : Nat.Prime 1301 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1301 : Nat.Prime 1301 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1307 : Nat.Prime 1307 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1307 : Nat.Prime 1307 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1373 : Nat.Prime 1373 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1373 : Nat.Prime 1373 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1427 : Nat.Prime 1427 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H3.R2.H3.R3.H2.R1.H2.R2.H3.R1.H1.R1.H2.R1.H3.R2.H3.R1.H4.R1.H4.R1.H4.R1.H1.lean (proof of this lemma)
+private theorem prime_1427 : Nat.Prime 1427 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1487 : Nat.Prime 1487 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1487 : Nat.Prime 1487 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1553 : Nat.Prime 1553 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H2.R3.H3.R2.H1.lean (proof of this lemma)
+private theorem prime_1553 : Nat.Prime 1553 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1571 : Nat.Prime 1571 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1571 : Nat.Prime 1571 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1607 : Nat.Prime 1607 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1607 : Nat.Prime 1607 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1609 : Nat.Prime 1609 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1609 : Nat.Prime 1609 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1627 : Nat.Prime 1627 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1627 : Nat.Prime 1627 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1699 : Nat.Prime 1699 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R2.H1.R1.H4.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_1699 : Nat.Prime 1699 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1733 : Nat.Prime 1733 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/OeisA7918.conjecture1.R2.H1.lean (proof of this lemma)
+private theorem prime_1733 : Nat.Prime 1733 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1759 : Nat.Prime 1759 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1759 : Nat.Prime 1759 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1801 : Nat.Prime 1801 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1801 : Nat.Prime 1801 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1847 : Nat.Prime 1847 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1847 : Nat.Prime 1847 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1931 : Nat.Prime 1931 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H3.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_1931 : Nat.Prime 1931 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_1933 : Nat.Prime 1933 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_1933 : Nat.Prime 1933 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_2063 : Nat.Prime 2063 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_2063 : Nat.Prime 2063 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_2081 : Nat.Prime 2081 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_2081 : Nat.Prime 2081 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_2089 : Nat.Prime 2089 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_2089 : Nat.Prime 2089 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_2131 : Nat.Prime 2131 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_2131 : Nat.Prime 2131 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_2161 : Nat.Prime 2161 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_2161 : Nat.Prime 2161 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_2393 : Nat.Prime 2393 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H3.R1.H1.R2.H2.R2.H2.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_2393 : Nat.Prime 2393 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_2593 : Nat.Prime 2593 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_2593 : Nat.Prime 2593 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_2693 : Nat.Prime 2693 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.lean (proof of this lemma)
+private theorem prime_2693 : Nat.Prime 2693 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_2879 : Nat.Prime 2879 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_2879 : Nat.Prime 2879 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_2927 : Nat.Prime 2927 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_2927 : Nat.Prime 2927 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_3037 : Nat.Prime 3037 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_3037 : Nat.Prime 3037 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_3221 : Nat.Prime 3221 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H3.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_3221 : Nat.Prime 3221 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_3301 : Nat.Prime 3301 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_3301 : Nat.Prime 3301 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_3359 : Nat.Prime 3359 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_3359 : Nat.Prime 3359 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_3449 : Nat.Prime 3449 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_3449 : Nat.Prime 3449 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_3469 : Nat.Prime 3469 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_3469 : Nat.Prime 3469 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_3511 : Nat.Prime 3511 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_3511 : Nat.Prime 3511 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_3547 : Nat.Prime 3547 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a114785.R1.H1.lean (proof of this lemma)
+private theorem prime_3547 : Nat.Prime 3547 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_3571 : Nat.Prime 3571 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_3571 : Nat.Prime 3571 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_3659 : Nat.Prime 3659 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_3659 : Nat.Prime 3659 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_3671 : Nat.Prime 3671 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_3671 : Nat.Prime 3671 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_4217 : Nat.Prime 4217 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_4217 : Nat.Prime 4217 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_4363 : Nat.Prime 4363 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_4363 : Nat.Prime 4363 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_4463 : Nat.Prime 4463 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_4463 : Nat.Prime 4463 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_4547 : Nat.Prime 4547 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_4547 : Nat.Prime 4547 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_5081 : Nat.Prime 5081 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_5081 : Nat.Prime 5081 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_5503 : Nat.Prime 5503 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H3.R1.H1.R2.H2.R2.H2.R1.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_5503 : Nat.Prime 5503 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_5557 : Nat.Prime 5557 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos141.erdos_141.R1.H1.lean (proof of this lemma)
+private theorem prime_5557 : Nat.Prime 5557 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_5641 : Nat.Prime 5641 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_5641 : Nat.Prime 5641 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_5749 : Nat.Prime 5749 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_5749 : Nat.Prime 5749 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_5851 : Nat.Prime 5851 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_5851 : Nat.Prime 5851 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_5923 : Nat.Prime 5923 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_5923 : Nat.Prime 5923 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_5953 : Nat.Prime 5953 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/OeisA7918.conjecture1.R2.H1.lean (proof of this lemma)
+private theorem prime_5953 : Nat.Prime 5953 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_6217 : Nat.Prime 6217 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_6217 : Nat.Prime 6217 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_6247 : Nat.Prime 6247 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_6247 : Nat.Prime 6247 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_6323 : Nat.Prime 6323 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_6323 : Nat.Prime 6323 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_6397 : Nat.Prime 6397 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos141.erdos_141.R1.H1.lean (proof of this lemma)
+private theorem prime_6397 : Nat.Prime 6397 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_6991 : Nat.Prime 6991 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_6991 : Nat.Prime 6991 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_7297 : Nat.Prime 7297 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_7297 : Nat.Prime 7297 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_7933 : Nat.Prime 7933 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H2.lean (proof of this lemma)
+private theorem prime_7933 : Nat.Prime 7933 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_8161 : Nat.Prime 8161 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_8161 : Nat.Prime 8161 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_9689 : Nat.Prime 9689 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_9689 : Nat.Prime 9689 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_9719 : Nat.Prime 9719 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/OeisA38771.conjecture2.R1.H1.R1.H2.lean (proof of this lemma)
+private theorem prime_9719 : Nat.Prime 9719 := by norm_num
 set_option maxRecDepth 4096 in
-private theorem prime_9929 : Nat.Prime 9929 := by norm_num1
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_9929 : Nat.Prime 9929 := by norm_num
 
-private theorem prime_10061 : Nat.Prime 10061 := by
-  apply lucasFromFactors 10061 3 [(2, 2), (5, 1), (503, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_5
-    · exact prime_503
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_10061 : Nat.Prime 10061 := by norm_num
 
-private theorem prime_10223 : Nat.Prime 10223 := by
-  apply lucasFromFactors 10223 5 [(2, 1), (19, 1), (269, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_19
-    · exact prime_269
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_10223 : Nat.Prime 10223 := by norm_num
 
-private theorem prime_10369 : Nat.Prime 10369 := by
-  apply lucasFromFactors 10369 13 [(2, 7), (3, 4)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_3
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_10369 : Nat.Prime 10369 := by norm_num
 
-private theorem prime_11083 : Nat.Prime 11083 := by
-  apply lucasFromFactors 11083 2 [(2, 1), (3, 1), (1847, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_3
-    · exact prime_1847
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_11083 : Nat.Prime 11083 := by norm_num
 
-private theorem prime_11411 : Nat.Prime 11411 := by
-  apply lucasFromFactors 11411 7 [(2, 1), (5, 1), (7, 1), (163, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_5
-    · exact prime_7
-    · exact prime_163
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_11411 : Nat.Prime 11411 := by norm_num
 
-private theorem prime_12037 : Nat.Prime 12037 := by
-  apply lucasFromFactors 12037 5 [(2, 2), (3, 1), (17, 1), (59, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_3
-    · exact prime_17
-    · exact prime_59
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_12037 : Nat.Prime 12037 := by norm_num
 
-private theorem prime_12569 : Nat.Prime 12569 := by
-  apply lucasFromFactors 12569 3 [(2, 3), (1571, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_1571
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_12569 : Nat.Prime 12569 := by norm_num
 
-private theorem prime_12647 : Nat.Prime 12647 := by
-  apply lucasFromFactors 12647 5 [(2, 1), (6323, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_6323
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_12647 : Nat.Prime 12647 := by norm_num
 
-private theorem prime_12791 : Nat.Prime 12791 := by
-  apply lucasFromFactors 12791 7 [(2, 1), (5, 1), (1279, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_5
-    · exact prime_1279
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a263979.R1.H1.lean (proof of this lemma)
+private theorem prime_12791 : Nat.Prime 12791 := by norm_num
 
-private theorem prime_13049 : Nat.Prime 13049 := by
-  apply lucasFromFactors 13049 3 [(2, 3), (7, 1), (233, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_7
-    · exact prime_233
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_13049 : Nat.Prime 13049 := by norm_num
 
-private theorem prime_13441 : Nat.Prime 13441 := by
-  apply lucasFromFactors 13441 11 [(2, 7), (3, 1), (5, 1), (7, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_3
-    · exact prime_5
-    · exact prime_7
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_13441 : Nat.Prime 13441 := by norm_num
 
-private theorem prime_14431 : Nat.Prime 14431 := by
-  apply lucasFromFactors 14431 3 [(2, 1), (3, 1), (5, 1), (13, 1), (37, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_3
-    · exact prime_5
-    · exact prime_13
-    · exact prime_37
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_14431 : Nat.Prime 14431 := by norm_num
 
-private theorem prime_14797 : Nat.Prime 14797 := by
-  apply lucasFromFactors 14797 2 [(2, 2), (3, 3), (137, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_3
-    · exact prime_137
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_14797 : Nat.Prime 14797 := by norm_num
 
-private theorem prime_15139 : Nat.Prime 15139 := by
-  apply lucasFromFactors 15139 2 [(2, 1), (3, 2), (29, 2)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_3
-    · exact prime_29
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_15139 : Nat.Prime 15139 := by norm_num
 
-private theorem prime_15269 : Nat.Prime 15269 := by
-  apply lucasFromFactors 15269 2 [(2, 2), (11, 1), (347, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_11
-    · exact prime_347
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_15269 : Nat.Prime 15269 := by norm_num
 
-private theorem prime_15749 : Nat.Prime 15749 := by
-  apply lucasFromFactors 15749 2 [(2, 2), (31, 1), (127, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_31
-    · exact prime_127
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_15749 : Nat.Prime 15749 := by norm_num
 
-private theorem prime_16091 : Nat.Prime 16091 := by
-  apply lucasFromFactors 16091 6 [(2, 1), (5, 1), (1609, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_5
-    · exact prime_1609
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean (proof of this lemma)
+private theorem prime_16091 : Nat.Prime 16091 := by norm_num
 
-private theorem prime_16097 : Nat.Prime 16097 := by
-  apply lucasFromFactors 16097 3 [(2, 5), (503, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_503
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H1.R2.H2.R1.H1.lean (proof of this lemma)
+private theorem prime_16097 : Nat.Prime 16097 := by norm_num
 
-private theorem prime_16481 : Nat.Prime 16481 := by
-  apply lucasFromFactors 16481 6 [(2, 5), (5, 1), (103, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_5
-    · exact prime_103
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_16481 : Nat.Prime 16481 := by norm_num
 
-private theorem prime_19009 : Nat.Prime 19009 := by
-  apply lucasFromFactors 19009 23 [(2, 6), (3, 3), (11, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_3
-    · exact prime_11
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/oeis-a333820.R1.H1.lean (proof of this lemma)
+private theorem prime_19009 : Nat.Prime 19009 := by norm_num
 
 private theorem prime_21283 : Nat.Prime 21283 := by
   apply lucasFromFactors 21283 11 [(2, 1), (3, 1), (3547, 1)] (by decide +kernel)
@@ -579,17 +603,8 @@ private theorem prime_21283 : Nat.Prime 21283 := by
     · exact prime_3
     · exact prime_3547
 
-private theorem prime_21379 : Nat.Prime 21379 := by
-  apply lucasFromFactors 21379 2 [(2, 1), (3, 1), (7, 1), (509, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_3
-    · exact prime_7
-    · exact prime_509
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_21379 : Nat.Prime 21379 := by norm_num
 
 private theorem prime_23017 : Nat.Prime 23017 := by
   apply lucasFromFactors 23017 5 [(2, 3), (3, 1), (7, 1), (137, 1)] (by decide +kernel)
@@ -656,17 +671,8 @@ private theorem prime_27283 : Nat.Prime 27283 := by
     · exact prime_3
     · exact prime_4547
 
-private theorem prime_28387 : Nat.Prime 28387 := by
-  apply lucasFromFactors 28387 2 [(2, 1), (3, 2), (19, 1), (83, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_3
-    · exact prime_19
-    · exact prime_83
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/OeisA7918.conjecture1.R2.H1.lean (proof of this lemma)
+private theorem prime_28387 : Nat.Prime 28387 := by norm_num
 
 private theorem prime_28687 : Nat.Prime 28687 := by
   apply lucasFromFactors 28687 6 [(2, 1), (3, 1), (7, 1), (683, 1)] (by decide +kernel)
@@ -714,16 +720,8 @@ private theorem prime_30539 : Nat.Prime 30539 := by
     · exact prime_2
     · exact prime_15269
 
-private theorem prime_34127 : Nat.Prime 34127 := by
-  apply lucasFromFactors 34127 5 [(2, 1), (113, 1), (151, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_113
-    · exact prime_151
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos141.erdos_141.R1.H1.lean (proof of this lemma)
+private theorem prime_34127 : Nat.Prime 34127 := by norm_num
 
 private theorem prime_35107 : Nat.Prime 35107 := by
   apply lucasFromFactors 35107 2 [(2, 1), (3, 1), (5851, 1)] (by decide +kernel)
@@ -747,18 +745,8 @@ private theorem prime_38653 : Nat.Prime 38653 := by
     · exact prime_3
     · exact prime_3221
 
-private theorem prime_41413 : Nat.Prime 41413 := by
-  apply lucasFromFactors 41413 6 [(2, 2), (3, 1), (7, 1), (17, 1), (29, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_3
-    · exact prime_7
-    · exact prime_17
-    · exact prime_29
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/OeisA117545.conjecture.R1.H1.lean (proof of this lemma)
+private theorem prime_41413 : Nat.Prime 41413 := by norm_num
 
 private theorem prime_41947 : Nat.Prime 41947 := by
   apply lucasFromFactors 41947 5 [(2, 1), (3, 1), (6991, 1)] (by decide +kernel)
@@ -922,16 +910,8 @@ private theorem prime_62129 : Nat.Prime 62129 := by
     · exact prime_11
     · exact prime_353
 
-private theorem prime_62213 : Nat.Prime 62213 := by
-  apply lucasFromFactors 62213 2 [(2, 2), (103, 1), (151, 1)] (by decide +kernel)
-  · reduce_mod_char
-  · intro f hf
-    simp only [List.mem_cons, List.not_mem_nil, or_false] at hf
-    rcases hf with rfl | rfl | rfl
-    all_goals refine ⟨?_, by reduce_mod_char; decide +kernel⟩
-    · exact prime_2
-    · exact prime_103
-    · exact prime_151
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_62213 : Nat.Prime 62213 := by norm_num
 
 private theorem prime_69763 : Nat.Prime 69763 := by
   apply lucasFromFactors 69763 2 [(2, 1), (3, 1), (7, 1), (11, 1), (151, 1)] (by decide +kernel)

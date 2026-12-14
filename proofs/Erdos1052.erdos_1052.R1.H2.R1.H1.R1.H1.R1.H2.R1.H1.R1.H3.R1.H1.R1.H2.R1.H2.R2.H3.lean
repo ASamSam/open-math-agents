@@ -22,16 +22,8 @@ private theorem lucas_certificate {p : ℕ} {a : ZMod p} {factors : List ℕ}
   obtain ⟨hprime, hroot⟩ := hcheck r hr
   rwa [(Nat.prime_dvd_prime_iff_eq hq hprime).mp hdvd]
 
-private theorem prime_2607359 : Nat.Prime 2607359 := by
-  refine lucas_certificate (a := (29 : ZMod 2607359))
-    (factors := [2, 13, 17, 17, 347]) (by norm_num) ?_ ?_
-  · change (29 : ZMod 2607359) ^ 2607358 = 1
-    reduce_mod_char
-  · intro r hr
-    simp at hr
-    rcases hr with rfl | rfl | rfl | rfl <;> constructor
-    all_goals first | (simp only [Nat.reduceSub, Nat.reduceDiv]; reduce_mod_char; decide) |
-      norm_num
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.lean (proof of this lemma)
+private theorem prime_2607359 : Nat.Prime 2607359 := by norm_num
 
 private theorem prime_15751691 : Nat.Prime 15751691 := by
   refine lucas_certificate (a := (2 : ZMod 15751691))

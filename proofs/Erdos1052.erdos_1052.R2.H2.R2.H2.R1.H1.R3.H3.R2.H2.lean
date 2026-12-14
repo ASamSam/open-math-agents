@@ -18,12 +18,15 @@ theorem H2 : ∀ p e : ℕ, p.Prime → p ≠ 2 → p % 4 = 3 → Odd e → 2 �
     rw [Nat.dvd_iff_mod_eq_zero]; omega
   exact (Nat.prime_two.pow_dvd_iff_le_factorization (by omega)).mp hd
 
+-- Source: https://github.com/lefttosolve2/open-math-agents/blob/c0427ab22adfdb6a0f73c7d5bbd171f68dc743b8/proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H1.R2.H3.lean (proof of this lemma)
 theorem H3 : ∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1) := by
   intro a ha
-  have he : Even (2 ^ a) := (Nat.even_pow' (by omega)).mpr even_two
-  refine ⟨Nat.factorization_eq_zero_of_not_dvd ?_, he.add_one⟩
-  rw [add_comm, ← even_iff_two_dvd]
-  exact Nat.not_even_iff_odd.mpr he.add_one
+  obtain ⟨k, rfl⟩ : ∃ k, a = k + 1 := ⟨a - 1, by omega⟩
+  constructor
+  · apply Nat.factorization_eq_zero_of_not_dvd
+    rw [pow_succ]
+    omega
+  · exact ⟨2 ^ k, by ring⟩
 
 end LB3v2
 
