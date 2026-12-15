@@ -1686,10 +1686,7 @@ def pair {α : Type*} [Fintype α] [LinearOrder α] (f h : α → ℝ) : ℝ :=
 lemma paired {α : Type*} [Fintype α] [LinearOrder α] (f : Fin 5 → α → ℝ) :
     (∑ x : Fin 5 → α, ((sgn (x 0) (x 1) : ℝ) * sgn (x 2) (x 3)) * ∏ a, f a (x a)) =
     pair (f 0) (f 1) * pair (f 2) (f 3) * ∑ i, f 4 i := by
-  rw [sum_five]
-  have h1 : pair (f 0) (f 1) * pair (f 2) (f 3) * ∑ i, f 4 i =
-      pair (f 0) (f 1) * (pair (f 2) (f 3) * ∑ i, f 4 i) := by ring
-  rw [h1]
+  rw [sum_five, mul_assoc]
   simp only [pair]
   simp_rw [sum_mul, mul_sum]
   apply sum_congr rfl
@@ -1857,8 +1854,6 @@ lemma exact_minor {N : ℕ} (g : Gaps) (hg : deficits g 0 ≤ N) :
   rw [if_pos hg]
   change (∑ i ∈ (univ : Finset (Fin 5 → Fin (N+1))).filter StrictMono,
       Matrix.det (Matrix.of fun a b : Fin 5 => binomialMass (N-deficits g a) (i b).val)) = _
-  have e : (univ : Finset (Fin 5 → Fin (N+1))).filter StrictMono =
-      (univ : Finset (Fin 5 → Fin (N+1))).filter StrictMono := rfl
   have hp := pfaffian (fun a (i : Fin (N+1)) => binomialMass (N-deficits g a) i.val)
     (fun a => mass_total _ N (Nat.sub_le _ _))
   convert hp using 1
@@ -1866,16 +1861,7 @@ lemma exact_minor {N : ℕ} (g : Gaps) (hg : deficits g 0 ≤ N) :
   dsimp only
   have hq (a b : Fin 5) (hb : deficits g b ≤ deficits g a) :=
     pair_binomial (N-deficits g a) (N-deficits g b) N (Nat.sub_le_sub_left hb N) (Nat.sub_le _ _)
-  rw [hq 0 1 (by simp [deficits]; grind)]
-  rw [hq 0 2 (by simp [deficits]; grind)]
-  rw [hq 0 3 (by simp [deficits]; grind)]
-  rw [hq 0 4 (by simp [deficits]; grind)]
-  rw [hq 1 2 (by simp [deficits]; grind)]
-  rw [hq 1 3 (by simp [deficits]; grind)]
-  rw [hq 1 4 (by simp [deficits]; grind)]
-  rw [hq 2 3 (by simp [deficits]; grind)]
-  rw [hq 2 4 (by simp [deficits]; grind)]
-  rw [hq 3 4 (by simp [deficits]; grind)]
+  rw [hq 0 1 (by simp [deficits]; grind), hq 0 2 (by simp [deficits]; grind), hq 0 3 (by simp [deficits]; grind), hq 0 4 (by simp [deficits]; grind), hq 1 2 (by simp [deficits]; grind), hq 1 3 (by simp [deficits]; grind), hq 1 4 (by simp [deficits]; grind), hq 2 3 (by simp [deficits]; grind), hq 2 4 (by simp [deficits]; grind), hq 3 4 (by simp [deficits]; grind)]
 
 open Filter Topology
 
@@ -2510,12 +2496,6 @@ lemma pointwise (g : Gaps) :
   field_simp
 
 
-lemma stepA {x y n : ℝ} (hx : |x| ≤ n) (hy : |y| ≤ 1) : |x + y| ≤ n + 1 :=
-  (abs_add_le x y).trans (add_le_add hx hy)
-
-lemma stepS {x y n : ℝ} (hx : |x| ≤ n) (hy : |y| ≤ 1) : |x - y| ≤ n + 1 :=
-  (abs_sub x y).trans (add_le_add hx hy)
-
 lemma minor_bounded (N : ℕ) (g : Gaps) : |minorMass N g| ≤ 15 := by
   by_cases hg : deficits g 0 ≤ N
   · rw [exact_minor g hg]
@@ -2526,22 +2506,23 @@ lemma minor_bounded (N : ℕ) (g : Gaps) : |minorMass N g| ≤ 15 := by
         (abs_interval (N-deficits g k) (N-deficits g l)) (abs_nonneg _) zero_le_one
     unfold bpf
     dsimp only
-    have a0 := h 1 2 3 4
-    have b1 := stepS a0 (h 1 3 2 4)
-    have b2 := stepA b1 (h 1 4 2 3)
-    have b3 := stepS b2 (h 0 2 3 4)
-    have b4 := stepA b3 (h 0 3 2 4)
-    have b5 := stepS b4 (h 0 4 2 3)
-    have b6 := stepA b5 (h 0 1 3 4)
-    have b7 := stepS b6 (h 0 3 1 4)
-    have b8 := stepA b7 (h 0 4 1 3)
-    have b9 := stepS b8 (h 0 1 2 4)
-    have b10 := stepA b9 (h 0 2 1 4)
-    have b11 := stepS b10 (h 0 4 1 2)
-    have b12 := stepA b11 (h 0 1 2 3)
-    have b13 := stepS b12 (h 0 2 1 3)
-    have b14 := stepA b13 (h 0 3 1 2)
-    grind
+    have := h 1 2 3 4
+    have := h 1 3 2 4
+    have := h 1 4 2 3
+    have := h 0 2 3 4
+    have := h 0 3 2 4
+    have := h 0 4 2 3
+    have := h 0 1 3 4
+    have := h 0 3 1 4
+    have := h 0 4 1 3
+    have := h 0 1 2 4
+    have := h 0 2 1 4
+    have := h 0 4 1 2
+    have := h 0 1 2 3
+    have := h 0 2 1 3
+    have := h 0 3 1 2
+    simp only [abs_le] at *
+    constructor <;> linarith
   · unfold minorMass
     grind
 
